@@ -20,7 +20,7 @@ OGrEE is neither SPLUNK, nor a DCIM (netbox) nor an ELK...
 This is the OGrEE 3D client: a 3D front end part of OGrEE, based on Unity game engine.
 If works with a simple CLI langage to define/manipulate DC objects from building to Memory module via PowerPanel.
 
-#Why OGrEE 3D ?
+# Why OGrEE 3D ?
 OGrEE 3D was firstly designed
 - to help "non certified" technicians to replace spare parts in complex IT devices
 - to avoid loosing time updating "vision/draw.io" schemas
@@ -36,5 +36,7 @@ Some use cases:
 
 
 # Work with OGrEE 3D
-To work in OGrEE 3D, we use a CLI langage: either in the build-in CLI or by loading a .ocli file.
-Some objects, like a room, a rack or a device can be defined by a template.
+To work in OGrEE 3D, we use a CLI langage: either in the build-in CLI or by loading a .ocli file: [CLI langage
+](https://github.com/ditrit/OGREE-3D/wiki/CLI-langage).  
+Some objects, like a room, a rack or a device can be defined by a template: [JSON template definitions
+](https://github.com/ditrit/OGREE-3D/wiki/JSON-template-definitions).  
