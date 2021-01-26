@@ -32,25 +32,25 @@ Dictrionary<string, string> | attributes  | Non standard attributes
 ## Non standard attributes
 Some attributes are mandatory to create specific objects, but are non standard.  
 
-Name           | Comment          | tenant | site | building | room | rack | device
----------------|------------------|--------|------|----------|------|------|-------
-color          | Hexadecimal code | yes    |      |          |      |      |
-orientation    | See below        |        | yes  |          | yes  | yes  | yes
-usableColor    |                  |        | yes  |          |      |      |
-reservedColor  |                  |        | yes  |          |      |      |
-technicalColor |                  |        | yes  |          |      |      |
-posXY          |                  |        |      | yes      | yes  | yes  | yes
-posXYUnit      |                  |        |      | yes      | yes  | yes  | yes
-posZ           |                  |        |      | yes      | yes  | yes  | yes
-posZUnit       |                  |        |      | yes      | yes  | yes  | yes
-size           |                  |        |      | yes      | yes  | yes  | yes
-sizeUnit       |                  |        |      | yes      | yes  | yes  | yes
-height         |                  |        |      | yes      | yes  | yes  | yes
-heightUnit     |                  |        |      | yes      | yes  | yes  | yes
-template       |                  |        |      |          | yes  | yes  | yes
-posU           |                  |        |      |          |      |      | yes
-slot           |                  |        |      |          |      |      | yes
-sizeU          |                  |        |      |          |      |      | yes
+Name           | Comment                         | tenant | site | building | room | rack | device
+---------------|---------------------------------|--------|------|----------|------|------|-------
+color          | Hexadecimal code                | yes    |      |          |      |      |
+orientation    | See below                       |        | yes  |          | yes  | yes  | yes
+usableColor    | Hexadecimal code                |        | yes  |          |      |      |
+reservedColor  | Hexadecimal code                |        | yes  |          |      |      |
+technicalColor | Hexadecimal code                |        | yes  |          |      |      |
+posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  | yes
+posXYUnit      | See below                       |        |      | yes      | yes  | yes  | yes
+posZ           |                                 |        |      | yes      | yes  | yes  | yes
+posZUnit       | See below                       |        |      | yes      | yes  | yes  | yes
+size           | Serialized Vector2              |        |      | yes      | yes  | yes  | yes
+sizeUnit       | See below                       |        |      | yes      | yes  | yes  | yes
+height         |                                 |        |      | yes      | yes  | yes  | yes
+heightUnit     | See below                       |        |      | yes      | yes  | yes  | yes
+template       |                                 |        |      |          | yes  | yes  | yes
+sizeU          | Optional if template if defined |        |      |          |      |      | yes
+slot           | Optional if posU if defined     |        |      |          |      |      | yes
+posU           | Optional if slot if defined     |        |      |          |      |      | yes
 
 ### Orientations
 Depending of the object category, the orientation can have specific values.  
