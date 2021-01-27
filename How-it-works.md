@@ -1,10 +1,11 @@
 # Contents
 - [OgreeObject class](#OgreeObject-class)
   - [Standard attributes](#Standard-attributes)
-    - [List of recognized categories](#List-of-recognized-categories)
   - [Non standard attributes](#Non-standard-attributes)
-    - [Orientations](#Orientations)
-    - [Units](#Units)
+- [Recognized values](#Recognized-values)
+  - [Categories](#Categories)
+  - [Orientations](#Orientations)
+  - [Units](#Units)
 
 # OgreeObject class
 Every object we populate in OGrEE 3D is an OgreeObject. 
@@ -21,24 +22,13 @@ string                      | description |
 string                      | domain      | The owner of the object
 Dictrionary<string, string> | attributes  | Non standard attributes
 
-### List of recognized categories
-- tenant
-- site
-- building
-- room
-- rack
-- device
-
 ## Non standard attributes
-Some attributes are mandatory to create specific objects, but are non standard.  
+- Some attributes are mandatory to create specific objects, but are non standard.  
 
 Name           | Comment                         | tenant | site | building | room | rack | device
 ---------------|---------------------------------|--------|------|----------|------|------|-------
-color          | Hexadecimal code                | yes    |      |          |      |      |
+color          | Hexadecimal code                | yes    |      |          |      | yes  | yes
 orientation    | See below                       |        | yes  |          | yes  | yes  | yes
-usableColor    | Hexadecimal code                |        | yes  |          |      |      |
-reservedColor  | Hexadecimal code                |        | yes  |          |      |      |
-technicalColor | Hexadecimal code                |        | yes  |          |      |      |
 posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  | yes
 posXYUnit      | See below                       |        |      | yes      | yes  | yes  | yes
 posZ           |                                 |        |      | yes      | yes  | yes  | yes
@@ -52,7 +42,28 @@ sizeU          | Optional if template if defined |        |      |          |   
 slot           | Optional if posU if defined     |        |      |          |      |      | yes
 posU           | Optional if slot if defined     |        |      |          |      |      | yes
 
-### Orientations
+- Some other attributes arn't mandatory but have an inpact in the objects.
+
+Name           | Comment                         | tenant | site | building | room | rack | device
+---------------|---------------------------------|--------|------|----------|------|------|-------
+usableColor    | Hexadecimal code                |        | yes  |          |      |      |
+reservedColor  | Hexadecimal code                |        | yes  |          |      |      |
+technicalColor | Hexadecimal code                |        | yes  |          |      |      |
+reserved       | Serialized custom Vector4       |        |      |          | yes  |      |
+technical      | Serialized custom Vector4       |        |      |          | yes  |      |
+
+- You can also add any custom attribute in `object.attributes`.
+
+# Recognized values
+## Categories
+- tenant
+- site
+- building
+- room
+- rack
+- device
+
+## Orientations
 Depending of the object category, the orientation can have specific values.  
 
 **For a room:**
@@ -73,7 +84,7 @@ Depending of the object category, the orientation can have specific values.
 - frontflipped
 - rearflipped
 
-### Units
+## Units
 - mm
 - cm
 - m
