@@ -1,6 +1,6 @@
 # Contents
 - [Glossary](#Glossary)
-- [Variable](#Variable)
+- [Variables](#Variables)
     - [Set a variable](#Set-a-variable)
     - [Use a variable](#Use-a-variable)
 - [Loading commands](#Loading-commands)
