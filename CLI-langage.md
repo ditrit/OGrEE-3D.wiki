@@ -25,10 +25,11 @@
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
     - [Modify object’s attribute](#Modify-object’s-attribute)
-        - [Display room’s tiles name or color](#Display-room’s-tiles-name-or-color) 
-        - [Display rack's U helpers](#Display-rack's-U-helpers) 
-        - [Display object's slots display](#Display-object's-slots-display) 
-        - [Display object's local coordinate system](#Display-object's-local-coordinate-system) 
+    - [Interact with objects](#Interact-with-Objects)
+        - [Room](#room)
+        - [Rack](#rack)
+        - [Device](#Device)
+        - [Rack Group](#Rack-Group)
 - [Manipulate UI](#Manipulate-UI)
     - [Enable/Disable wireframe mode](#Enable/Disable-wireframe-mode)
     - [Display infos panel](#Display-infos-panel)
@@ -231,40 +232,59 @@ You can modify areas only if the room has no racks in it.
 
 ## Modify object's attribute
 Works with single or multi selection.  
-*`[name]` can be `selection` or `_` for modifying selected objects attributes  
-`[datacenter].[attribute]` can be description / address / zipcode / city / country / gps(format:[x,y,z]) / tenant / usableColor / reservedColor / technicalColor  
-`[building].[attribute]` can be description / nbfloors  
-`[room].[attribute]` can be description / floors / tenant  
-`[object].[attribute]` can be description / vendor / type / model / serial / tenant / alpha  
-`[tenant].[attribute]` can be mainContact / mainPhone / mainEmail*  
+*`[name]` can be `selection` or `_` for modifying selected objects attributes*  
 ```  
-[full name].[attribute]=[value]
+[name].[attribute]=[value]
 
 selection.[attribute]=[value]
 _.[attribute]=[value]
 ```  
+## Interact with objects
+The same way you can modify object's attributes, you can interact with them through specific commands.  
 
-### Display room's tiles name or color  
+### Room
+- Display or hide tiles name
 ```
-[room].tilesName=[true|false]
-[room].tilesColor=[true|false]
+[name].tilesName=[true|false]
 ```  
 
-### Display rack's U helpers
-Display or hide U location dummies to simply identify objects in a rack.  
+- Display or hide colors and textures  
 ```
-[rack].U=[true|false]
+[name].tilesColor=[true|false]
 ```  
 
-### Display object's slots display
+### Rack 
+- Display or hide rack's U helpers to simply identify objects in a rack.  
+```
+[name].U=[true|false]
+```  
+
+- Display or hide rack's slots
 ```
 [name].slots=[true|false]
 ```  
 
-### Display object's local coordinate system
+- Display or hide rack's local coordinate system
 ```
 [name].localCS=[true|false]
 ```  
+
+### Device
+- Display or hide device's slots
+```
+[name].slots=[true|false]
+```  
+
+- Display or hide device's local coordinate system
+```
+[name].localCS=[true|false]
+```  
+
+### Rack Group
+- Display or hide contained racks
+```
+[name].racks=[true|false]
+```
 
 # Manipulate UI
 ## Delay commands
