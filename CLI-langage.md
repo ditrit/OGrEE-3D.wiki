@@ -19,6 +19,8 @@
     - [Create a Separator](#Create-a-Separator)
     - [Create a Rack](#Create-a-Rack)
     - [Create a Device](#Create-a-Device)
+    - [Create a Rack Group](#Create-a-Rack-Group)
+    - [Create a corridor](#Create-a-corridor)
 - [Set commands](#Set-commands)
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
@@ -187,6 +189,24 @@ All other devices (blades / components like processor, memory, adapters, disks..
 +dv:[name]@[slot]@[template]
 +dv:[name]@[slot]@[template]@[side]
 ```  
+
+## Create a Rack Group
+A Rack group is a box containing all given racks.  
+`r1,r2,...,rN` are the short names (eg. A01 instead of tn.si.bd.ro.A01)  
+```
++rackgroup:[name]@{r1,r2,...,rN}
++rg:[name]@{r1,r2,...,rN}
+```
+
+## Create a Corridor
+A corridor is a cold or warm corridor.  
+`r1` and `r2` are respectively the racks at the lower right and upper left corners of the corridor.  
+`[temperature]` is cold or warm.
+
+```
++corridor:[name]@{r1,r2}@[temperature]
++co:[name]@{r1,r2}@[temperature]
+```
 
 # Set commands  
 You have to modify an object in the same file than its creation.   
