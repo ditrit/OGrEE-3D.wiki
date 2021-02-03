@@ -239,6 +239,13 @@ Works with single or multi selection.
 selection.[attribute]=[value]
 _.[attribute]=[value]
 ```  
+
+Object's description attribute is a list: you have to use an index to fill one.  
+```
+[name].description1=[value]
+[name].description[N]=[value] where [N] is an index, starting at 1
+```
+
 ## Interact with objects
 The same way you can modify object's attributes, you can interact with them through specific commands.  
 
