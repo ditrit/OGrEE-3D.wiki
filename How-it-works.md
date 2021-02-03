@@ -18,7 +18,7 @@ string                      | name        | The "short" name of the object
 string                      | id          | Given by server
 string                      | parentId    | The ID of the parent object
 string                      | category    | Must be part of the following list to be recognized
-string                      | description | 
+List<string>                | description | 
 string                      | domain      | The owner of the object
 Dictrionary<string, string> | attributes  | Non standard attributes
 
