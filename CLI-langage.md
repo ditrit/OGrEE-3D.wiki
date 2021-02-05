@@ -20,7 +20,7 @@
     - [Create a Rack](#Create-a-Rack)
     - [Create a Device](#Create-a-Device)
     - [Create a Rack Group](#Create-a-Rack-Group)
-    - [Create a corridor](#Create-a-corridor)
+    - [Create a Corridor](#Create-a-Corridor)
 - [Set commands](#Set-commands)
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
@@ -201,7 +201,7 @@ A Rack group is a box containing all given racks.
 
 ## Create a Corridor
 A corridor is a cold or warm corridor.  
-`r1` and `r2` are respectively the racks at the lower right and upper left corners of the corridor.  
+`r1` and `r2` are respectively the racks at the lower left and upper right corners of the corridor.  
 `[temperature]` is cold or warm.
 
 ```
