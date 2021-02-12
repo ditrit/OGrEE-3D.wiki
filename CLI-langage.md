@@ -255,7 +255,7 @@ The default label is the object's name.
 
 ### Choose displayed attribute
 You can change the displayed attribute with a command:  
-*`[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `descriptionX` where X is the index of the wanted description.*  
+*`[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `description[N]` where N is the index of the wanted description.*  
 ```
 [name].[label]=[attribute]
 ```
