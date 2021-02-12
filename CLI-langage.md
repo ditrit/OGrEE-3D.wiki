@@ -25,6 +25,9 @@
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
     - [Modify object’s attribute](#Modify-objects-attribute)
+    - [Labels](#Labels)
+        - [Choose displayed attribute](#Choose-displayed-attribute)
+        - [Modify label's font](#Modify-labels-font)
     - [Interact with objects](#Interact-with-objects)
         - [Room](#room)
         - [Rack](#rack)
@@ -244,6 +247,25 @@ Object's description attribute is a list: you have to use an index to fill one.
 ```
 [name].description1=[value]
 [name].description[N]=[value] where [N] is an index, starting at 1
+```
+
+## Labels
+Some objects have a label displayed in there 3D model: racks, devices, rack groups and corridors.  
+The default label is the object's name.  
+
+### Choose displayed attribute
+You can change the displayed attribute with a command:  
+*`[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `descriptionX` where X is the index of the wanted description.*  
+```
+[name].[label]=[attribute]
+```
+
+### Modify label's font
+You can make the font bold, italic or change its color.  
+```
+[name].labelFont=bold           //will toggle bold
+[name].labelFont=italic         //will toggle bold
+[name].labelFont=color@[color]  
 ```
 
 ## Interact with objects
