@@ -15,8 +15,16 @@
       { "name" : "Name", "pos1XYm" : [x,y], pos2XYm : [x,y] },
       ...
   ],
+  "colors" : [
+      {"name": "Name", "value": "hexadecimal"},
+      ...
+  ],
+  "textures" : [
+      {"name": "Name", "path": "Path/file.png"},
+      ...
+  ],
   "tiles" : [
-      { "location": "x/y",   "name": "Name", "label" : "Label", "type" : "plain|perf30|perf50", "color": "standard|color", "comment": "Comment"},
+      { "location": "x/y",   "name": "Name", "label" : "Label", "texture" : "TextureName", "color": "hexadecimal|@color", "comment": "Comment"},
       ...
   ],
   "aisles" : [
