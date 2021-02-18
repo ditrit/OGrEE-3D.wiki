@@ -65,6 +65,8 @@ technical      | Serialized custom Vector4       |        |      |          | ye
 - room
 - rack
 - device
+- rackgroup
+- corridor
 
 ## Orientations
 Depending of the object category, the orientation can have specific values.  
