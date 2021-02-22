@@ -11,6 +11,7 @@
     - [Select child / children object](#Select-child--children-object)
     - [Select parent object](#Select-parent-object)
     - [Delete object](#Delete-object)
+    - [Focus an object](#Focus-an-object)
 - [Create commands](#Create-commands)
     - [Create a Tenant](#Create-a-Tenant)
     - [Create a Site](#Create-a-Site)
@@ -107,6 +108,12 @@ If `@server` is used, also delete item in server
 -[name]@server  
 -selection@server  
 ```  
+
+## Focus an object
+*If `[name]` is empty, unfocus all items*  
+```
+>[name]
+```
 
 # Create commands
 ## Create a Tenant
