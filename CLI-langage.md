@@ -34,6 +34,7 @@
         - [Rack](#rack)
         - [Device](#Device)
         - [Rack Group](#Rack-Group)
+    - [Move a rack](#Move-a-rack)
 - [Manipulate UI](#Manipulate-UI)
     - [Enable/Disable wireframe mode](#Enable/Disable-wireframe-mode)
     - [Display infos panel](#Display-infos-panel)
@@ -320,6 +321,14 @@ The same way you can modify object's attributes, you can interact with them thro
 - Display or hide contained racks
 ```
 [name].racks=[true|false]
+```
+
+## Move a rack
+You can move a rack in its room.  
+*`[pos]` is the new position by default. If `relative` used, `[pos]` is the offset to apply to the rack*  
+```
+~[name]@[pos]
+~[name]@[pos]@relative
 ```
 
 # Manipulate UI
