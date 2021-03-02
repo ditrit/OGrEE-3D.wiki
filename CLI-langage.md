@@ -325,7 +325,8 @@ The same way you can modify object's attributes, you can interact with them thro
 
 ## Move a rack
 You can move a rack in its room.  
-*`[pos]` is the new position by default. If `relative` used, `[pos]` is the offset to apply to the rack*  
+*`[pos]` is a Vector2 [x,y] (tile,tile): the new position of the rack by default.  
+If `@relative`, `[pos]` is the offset to apply to the rack instead*  
 ```
 ~[name]@[pos]
 ~[name]@[pos]@relative
