@@ -27,7 +27,7 @@
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
     - [Modify object’s attribute](#Modify-objects-attribute)
     - [Labels](#Labels)
-        - [Choose displayed attribute](#Choose-displayed-attribute)
+        - [Choose Label](#Choose-Label)
         - [Modify label's font](#Modify-labels-font)
     - [Interact with objects](#Interact-with-objects)
         - [Room](#room)
@@ -146,7 +146,8 @@ Room must be child of a building.
 Its name will be displayed in the center of the room in its local coordinates system.  
 *`[pos]` is a Vector3 [x,y,z] (m,m,m)  
 `[size]` is a Vector3 [width,length,height] (m,m,m)
-`[template]` is the name of the room template*  
+`[template]` is the name of the room template  
+`[orientation]` is more precise than the building's one: you have to specify the direction of the rows/columns: [+/-X][+/-Y]. eg: +E+N or -W+S*  
 ```
 +room:[name]@[pos]@[size]@[orientation]  
 +room:[name]@[pos]@[template]  
@@ -261,11 +262,12 @@ Object's description attribute is a list: you have to use an index to fill one.
 Some objects have a label displayed in there 3D model: racks, devices, rack groups and corridors.  
 The default label is the object's name.  
 
-### Choose displayed attribute
-You can change the displayed attribute with a command:  
-*`[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `description[N]` where N is the index of the wanted description.*  
+### Choose Label
+You can change the label by a string or with a choosen attribute:  
+*`#[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `description[N]` where N is the index of the wanted description.*  
 ```
-[name].[label]=[attribute]
+[name].label=#[attribute]
+[name].label=[string]
 ```
 
 ### Modify label's font
@@ -290,7 +292,12 @@ The same way you can modify object's attributes, you can interact with them thro
 [name].tilesColor=[true|false]
 ```  
 
-### Rack 
+### Rack  
+- Display or hide rack's box. This will also affect its label  
+```
+[name].alpha=[true|false]
+```  
+
 - Display or hide rack's U helpers to simply identify objects in a rack.  
 ```
 [name].U=[true|false]
@@ -306,7 +313,12 @@ The same way you can modify object's attributes, you can interact with them thro
 [name].localCS=[true|false]
 ```  
 
-### Device
+### Device  
+- Display or hide device's box. This will also affect its label  
+```
+[name].alpha=[true|false]
+```  
+
 - Display or hide device's slots
 ```
 [name].slots=[true|false]
