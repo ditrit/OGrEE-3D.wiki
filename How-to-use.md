@@ -49,4 +49,6 @@ Tenant
              |  |_ Device
              |  |_ ...
              |_ ...
+             |_ RackGroup
+             |_ Corridor
 ```
