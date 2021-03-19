@@ -252,7 +252,12 @@ selection.[attribute]=[value]
 _.[attribute]=[value]
 ```  
 
-Object's description attribute is a list: you have to use an index to fill one.  
+- Object's domain can be changed recursively for changing all it's children's domains at the same time.  
+```
+[name].domain=[value]@recursive
+```  
+
+- Object's description attribute is a list: you have to use an index to fill one.  
 ```
 [name].description1=[value]
 [name].description[N]=[value] where [N] is an index, starting at 1
