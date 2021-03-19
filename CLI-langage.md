@@ -204,6 +204,7 @@ All other devices (blades / components like processor, memory, adapters, disks..
 ```  
 
 ## Create a Rack Group
+RackGroup must be child of a room
 A Rack group is a box containing all given racks.  
 `r1,r2,...,rN` are the short names (eg. A01 instead of tn.si.bd.ro.A01)  
 ```
@@ -212,6 +213,7 @@ A Rack group is a box containing all given racks.
 ```
 
 ## Create a Corridor
+Corridor must be child of a room
 A corridor is a cold or warm corridor.  
 `r1` and `r2` are respectively the racks at the lower left and upper right corners of the corridor.  
 `[temperature]` is cold or warm.
