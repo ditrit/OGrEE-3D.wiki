@@ -25,35 +25,35 @@ Dictrionary<string, string> | attributes  | Non standard attributes
 ## Non standard attributes
 - Some attributes are mandatory to create specific objects, but are non standard.  
 
-Name           | Comment                         | tenant | site | building | room | rack | device | rackGroup | corridor
----------------|---------------------------------|--------|------|----------|------|------|--------|-----------|---------
-color          | Hexadecimal code                | yes    |      |          |      |      |        |           |
-orientation    | See below                       |        | yes  |          | yes  | yes  | yes    |           |
-posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |           |
-posXYUnit      | See below                       |        |      | yes      | yes  | yes  | yes    |           |
-posZ           |                                 |        |      | yes      | yes  | yes  | yes    |           |
-posZUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |           |
-size           | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |           |
-sizeUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |           |
-height         |                                 |        |      | yes      | yes  | yes  | yes    |           |
-heightUnit     | See below                       |        |      | yes      | yes  | yes  | yes    |           |
-template       |                                 |        |      |          | yes  | yes  | yes    |           |
-sizeU          | Optional if template if defined |        |      |          |      |      | yes    |           |
-slot           | Optional if posU if defined     |        |      |          |      |      | yes    |           |
-posU           | Optional if slot if defined     |        |      |          |      |      | yes    |           |
-racksList      | All list for rg, corners for co |        |      |          |      |      |        | yes       | yes
-temperature    | cold or warm                    |        |      |          |      |      |        |           | yes
+Name           | Comment                         | tenant | site | building | room | rack | device | group | corridor
+---------------|---------------------------------|--------|------|----------|------|------|--------|-------|---------
+color          | Hexadecimal code                | yes    |      |          |      |      |        |       |
+orientation    | See below                       |        | yes  |          | yes  | yes  | yes    |       |
+posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |       |
+posXYUnit      | See below                       |        |      | yes      | yes  | yes  | yes    |       |
+posZ           |                                 |        |      | yes      | yes  | yes  | yes    |       |
+posZUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |       |
+size           | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |       |
+sizeUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |       |
+height         |                                 |        |      | yes      | yes  | yes  | yes    |       |
+heightUnit     | See below                       |        |      | yes      | yes  | yes  | yes    |       |
+template       |                                 |        |      |          | yes  | yes  | yes    |       |
+sizeU          | Optional if template if defined |        |      |          |      |      | yes    |       |
+slot           | Optional if posU if defined     |        |      |          |      |      | yes    |       |
+posU           | Optional if slot if defined     |        |      |          |      |      | yes    |       |
+content        | All list for gr, corners for co |        |      |          |      |      |        | yes   | yes
+temperature    | cold or warm                    |        |      |          |      |      |        |       | yes
 
 - Some other attributes arn't mandatory but have an inpact in the objects.
 
-Name           | Comment                         | tenant | site | building | room | rack | device | rackGroup | corridor
----------------|---------------------------------|--------|------|----------|------|------|--------|-----------|---------
-color          | Hexadecimal code                |        |      |          |      | yes  | yes    | yes       |
-usableColor    | Hexadecimal code                |        | yes  |          |      |      |        |           |
-reservedColor  | Hexadecimal code                |        | yes  |          |      |      |        |           |
-technicalColor | Hexadecimal code                |        | yes  |          |      |      |        |           |
-reserved       | Serialized custom Vector4       |        |      |          | yes  |      |        |           |
-technical      | Serialized custom Vector4       |        |      |          | yes  |      |        |           |
+Name           | Comment                         | tenant | site | building | room | rack | device | group | corridor
+---------------|---------------------------------|--------|------|----------|------|------|--------|-------|---------
+color          | Hexadecimal code                |        |      |          |      | yes  | yes    | yes   |
+usableColor    | Hexadecimal code                |        | yes  |          |      |      |        |       |
+reservedColor  | Hexadecimal code                |        | yes  |          |      |      |        |       |
+technicalColor | Hexadecimal code                |        | yes  |          |      |      |        |       |
+reserved       | Serialized custom Vector4       |        |      |          | yes  |      |        |       |
+technical      | Serialized custom Vector4       |        |      |          | yes  |      |        |       |
 
 - You can also add any custom attribute in `object.attributes`.
 
@@ -71,11 +71,17 @@ technical      | Serialized custom Vector4       |        |      |          | ye
 ## Orientations
 Depending of the object category, the orientation can have specific values.  
 
-**For a room:**
+**For a site:**
 - EN
 - NW
 - WS
-- SE  
+- SE
+
+**For a room:**
+- [+|-]E[+|-]N
+- [+|-]N[+|-]W
+- [+|-]W[+|-]S
+- [+|-]S[+|-]E  
 
 **For a rack:**
 - front
