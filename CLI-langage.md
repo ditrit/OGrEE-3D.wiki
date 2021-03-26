@@ -20,7 +20,7 @@
     - [Create a Separator](#Create-a-Separator)
     - [Create a Rack](#Create-a-Rack)
     - [Create a Device](#Create-a-Device)
-    - [Create a Rack Group](#Create-a-Rack-Group)
+    - [Create a Group](#Create-a-Group)
     - [Create a Corridor](#Create-a-Corridor)
 - [Set commands](#Set-commands)
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
@@ -203,13 +203,15 @@ All other devices (blades / components like processor, memory, adapters, disks..
 +dv:[name]@[slot]@[template]@[side]
 ```  
 
-## Create a Rack Group
-RackGroup must be child of a room
-A Rack group is a box containing all given racks.  
-`r1,r2,...,rN` are the short names (eg. A01 instead of tn.si.bd.ro.A01)  
+## Create a Group
+Group must be child of a room or a rack
+A group is a box containing all given children.  
+- If the group is a child of a room, it can contain racks and corridors. 
+- If the group is a child of a rack, it can contain devices.
+`c1,c2,...,cN` are the short names (eg. A01 instead of tn.si.bd.ro.A01)  
 ```
-+rackgroup:[name]@{r1,r2,...,rN}
-+rg:[name]@{r1,r2,...,rN}
++group:[name]@{c1,c2,...,cN}
++gr:[name]@{c1,c2,...,cN}
 ```
 
 ## Create a Corridor
