@@ -33,6 +33,8 @@ You can also start the client with an .ocli file:
 To populate object, you can either load a .ocli file with CLI commands written in it or type them directly on the build-in CLI.  
 Details about the CLI langage: https://github.com/ditrit/OGREE-3D/wiki/CLI-langage.
 
+When you load a .ocli file, all commands in this file will be put at the end of the current file. If you want to modify an object, you should create and modify it in the same .ocli file. 
+
 # Object hierarchy
 We have to respect this object hierarchy in order to populate objects.  
 ```
