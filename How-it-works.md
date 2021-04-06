@@ -29,12 +29,12 @@ Name           | Comment                         | tenant | site | building | ro
 ---------------|---------------------------------|--------|------|----------|------|------|--------|-------|---------
 color          | Hexadecimal code                | yes    |      |          |      |      |        |       |
 orientation    | See below                       |        | yes  |          | yes  | yes  | yes    |       |
-posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |       |
-posXYUnit      | See below                       |        |      | yes      | yes  | yes  | yes    |       |
-posZ           |                                 |        |      | yes      | yes  | yes  | yes    |       |
-posZUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |       |
-size           | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |       |
-sizeUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |       |
+posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  |        |       |
+posXYUnit      | See below                       |        |      | yes      | yes  | yes  |        |       |
+posZ           |                                 |        |      | yes      | yes  | yes  |        |       |
+posZUnit       | See below                       |        |      | yes      | yes  | yes  |        |       |
+size           | Serialized Vector2              |        |      | yes      | yes  | yes  |        |       |
+sizeUnit       | See below                       |        |      | yes      | yes  | yes  |        |       |
 height         |                                 |        |      | yes      | yes  | yes  | yes    |       |
 heightUnit     | See below                       |        |      | yes      | yes  | yes  | yes    |       |
 template       |                                 |        |      |          | yes  | yes  | yes    |       |
