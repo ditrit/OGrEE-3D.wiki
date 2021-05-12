@@ -9,12 +9,13 @@
 
 ## Config file
 In the "*OGREE 3D_Data*" folder, we can find "*config.json*".  
-Name       | Value         | Comment
------------|---------------|---
-verbose    | true or false |
-fullscreen | true or false |
-textures   | name:path     | <path> can be a local file or an url 
-db_url     | url           |
+Name       | Value            | Comment
+-----------|------------------|---
+verbose    | true or false    |
+fullscreen | true or false    |
+textures   | name:path        | <path> can be a local file or an url 
+db_url     | url              |
+db_token   | id token for api | 
 
 ## Command line arguments
 Each config file parameter can be overrided with a command line argument
@@ -22,6 +23,7 @@ Each config file parameter can be overrided with a command line argument
 --verbose [true|false]
 --fullscreen [true|false]
 --serverUrl [url]
+--serverToken [token]
 ```
 
 You can also start the client with an .ocli file:
@@ -49,8 +51,9 @@ Tenant
              |  |   |   |_ Sub-device
              |  |   |_ ...
              |  |_ Device
+             |  |_ Group
              |  |_ ...
              |_ ...
-             |_ RackGroup
+             |_ Group
              |_ Corridor
 ```
