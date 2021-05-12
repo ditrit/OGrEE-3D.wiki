@@ -48,6 +48,7 @@
  "fulldepth" : "yes/no",
  "sizeWDHmm"  : [width ,depth ,height],
  "sizeWDU"  : [width ,depth ,heightU],
+ "fbxModel" : "url",
  "components" : [
    { "location": "location",  "family": "u/ou", "role": "rack", "installed" : "fulldepth/rear/front/left/right/rearleft/rearright",  "elemPos" : [x,y,z] , "elemSize" : [x,y,z], "mandatory":"yes/no", "labelPos":"front/rear/frontrear/top/right/left/none" },
     ...
@@ -68,6 +69,7 @@
  "side"        : "front/rear/frontflipped/rearflipped",
  "fulldepth"  : "yes/no",
  "sizeWDHmm"   : [x,y,z],
+ "fbxModel" : "url",
  "components"  : [
   { "location": "location",  "type": "chassis/blade",   "role": "parent/child", "position" : "front/rear",  "elemPos" : [x,y,z],  "elemSize" : [x,y,z], "mandatory":"yes/no",  "labelPos":"front/rear/frontrear/left/right/top/none" },
   ...    
