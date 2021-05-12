@@ -56,6 +56,7 @@
 }
 
 ```  
+If the *fbxModel* field is completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.  
 
 # Device template
 ```
@@ -76,3 +77,4 @@
   ]
 }
 ```  
+If the *fbxModel* field is completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.  
