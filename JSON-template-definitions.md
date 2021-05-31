@@ -1,7 +1,8 @@
 # Contents
 - [Room template](#Room-template)
-- [Rack template](#Rack-template)
-- [Device template](#Device-template)
+- [Object template](#Object-template)
+  - [Colors definition](#Colors-definition)
+  - [Components/slots definition](#Componentsslots-definition)
 
 # Room template
 ```
@@ -34,47 +35,80 @@
 }
 ```  
 
-# Rack template
+# Object template
 ```
-{ 
- "name"       : "Name can have spaces",
- "slug"       : "slug-is-lowercase-with-no-space",
- "vendor"     : "Vendor",
- "model"      : "Model",
- "type"       : "rack",
- "role"       : "parent",
- "orientation": "horizontal",      
- "side"       : "top",
- "fulldepth" : "yes/no",
- "sizeWDHmm"  : [width ,depth ,height],
- "sizeWDU"  : [width ,depth ,heightU],
- "fbxModel" : "url",
- "components" : [
-   { "location": "location",  "family": "u/ou", "role": "rack", "installed" : "fulldepth/rear/front/left/right/rearleft/rearright",  "elemPos" : [x,y,z] , "elemSize" : [x,y,z], "mandatory":"yes/no", "labelPos":"front/rear/frontrear/top/right/left/none" },
+{
+  "slug"        : "",
+  "description" : "",
+  "category"    : "",
+  "side"        : "",
+  "fulldepth"   : "",
+  "sizeWDHmm"   : [x,y,z],
+  "fbxModel"    : "",
+  "attributes   : {
+    "type" : "",
     ...
+  },
+  "colors"      : [
+    { ... }
+  ],
+  "components"  : [
+    { ... }
+  ],
+  "slots"       : [
+    { ... }
   ]
 }
-
-```  
-If the *fbxModel* field is completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.  
-
-# Device template
 ```
-{ 
- "slug"        : "slug-is-lowercase-with-no-space",
- "description" : "Description can have spaces",
- "vendor"      : "Vendor",
- "model"       : "Model",
- "type"        : "chassis/blade",
- "role"        : "parent/child",
- "side"        : "front/rear/frontflipped/rearflipped",
- "fulldepth"  : "yes/no",
- "sizeWDHmm"   : [x,y,z],
- "fbxModel" : "url",
- "components"  : [
-  { "location": "location",  "type": "chassis/blade",   "role": "parent/child", "position" : "front/rear",  "elemPos" : [x,y,z],  "elemSize" : [x,y,z], "mandatory":"yes/no",  "labelPos":"front/rear/frontrear/left/right/top/none" },
-  ...    
-  ]
+attribute   | comment
+------------|----------
+slug        | Name used for using the template, lowercase without spaces
+description | *description1* of the OgreeObject
+category    | "rack" or "device"
+side        | **Only used for devices.** "front", "rear", "frontflipped" or "rearflipped".
+fulldepth   | **Only used for devices.** "yes" or "no".
+sizeWDHmm   | [width ,depth ,height] in mm.
+fbxModel    | Can be left blank. If completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.
+attributes  | Custom attributes used to define the object, in the `"key":"value"` format.  
+type        | **Only used for devices.** Complete *deviceType* attribute of a device.
+colors      | Custom colors used only in the current json template. ([See below](#Colors-definition))
+components  | Sub-parts of the object, with OgreeObject properties. ([See below](#Componentsslots-definition))
+slots       | Slots to place devices. ([See below](#Componentsslots-definition))
+
+## Colors definition
+```
+{
+  "name"  : "",
+  "value" : ""
 }
-```  
-If the *fbxModel* field is completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.  
+```
+attribute | comment
+----------|----------
+name      | Name of the color to define
+value     | Hexadecimal code of the color to define
+
+## Components/slots definition
+```
+{
+  "location"   : "",
+  "type"       : "",
+  "elemOrient" : "",
+  "elemPos"    : [x,y,z],
+  "elemSize"   : [x,y,z],
+  "mandatory"  : "",
+  "labelPos"   : "",
+  "color"      : ""
+}
+```
+attribute  | comment
+-----------|----------
+location   | name of the component/slot.
+type       | *deviceType* for device's slot.
+factor     | **Blank for rack template.** Form factor of the device's slot.
+elemOrient | **Mandatory for rack slot.** "horizontal" or "vertical".
+elemPos    | [x,y,z]
+elemSize   | [x,y,z]
+mandatory  | "yes" or "no"
+labelPos   | "front", "rear", "frontrear", "top", "right", "left" or "none"
+color      | Hexadecimal code or `@[definedColor]`
+ 
