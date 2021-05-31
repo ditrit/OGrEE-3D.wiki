@@ -74,10 +74,9 @@ ${[name]}
 ```
 
 ## Load template from JSON
-*`[type]` type of template: rack, room or device  
-`[path]` path of the file*  
+*`[path]` path of the json file*  
 ```
-.template:[type]@[path]
+.template:[path]
 ```  
 
 # Hierarchy commands
