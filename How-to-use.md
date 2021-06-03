@@ -46,9 +46,9 @@ Tenant
          |_ Room
              |_Rack
              |  |_ Device
-             |  |   |_ Sub-device
-             |  |   |   |_ Sub-device
-             |  |   |   |_ Sub-device
+             |  |   |_ Device
+             |  |   |   |_ Device
+             |  |   |   |_ Device
              |  |   |_ ...
              |  |_ Device
              |  |_ Group
