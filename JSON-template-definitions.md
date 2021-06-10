@@ -93,7 +93,6 @@ string | orientation | -
   "slug"        : "",
   "description" : "",
   "category"    : "",
-  "side"        : "",
   "sizeWDHmm"   : [width,depth,height],
   "fbxModel"    : "",
   "attributes"  : {
@@ -116,7 +115,6 @@ Type                       | Attribute   | Comment
 string                     | slug        | Name used for using the template, lowercase without spaces.
 string                     | description | *description1* of the OgreeObject.
 string                     | category    | "rack" or "device"
-string                     | side        | **Only used for devices.** "front", "rear", "frontflipped" or "rearflipped".
 float[]                    | sizeWDHmm   | [width,depth,height] in mm.
 string                     | fbxModel    | Can be left blank. If completed, the client will download the 3D model with the TriLib plugin. The url has to be the direct link to a ".fbx" file.
 Dictrionary<string,string> | attributes  | Custom attributes used to define the object, in the `"key":"value"` format.  
