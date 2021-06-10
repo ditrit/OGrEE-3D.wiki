@@ -133,22 +133,24 @@ struct[]                   | slots       | Slots to place devices. ([See below](
   "elemOrient" : "",
   "elemPos"    : [x,y,z],
   "elemSize"   : [width,depth,height],
-  "mandatory"  : "",
   "labelPos"   : "",
   "color"      : ""
+  "attributes" : {
+    "factor" : ""
+  }
 }
 ```
-Type    | Attribute  | Comment
---------|------------|----------
-string  | location   | name of the component/slot.
-string  | type       | *deviceType* for device's slot.
-string  | factor     | **Blank for rack template.** Form factor of the device's slot.
-string  | elemOrient | **Mandatory for rack slot.** "horizontal" or "vertical".
-float[] | elemPos    | [x,y,z]
-flaot[] | elemSize   | [width,depth,height]
-string  | mandatory  | "yes" or "no"
-string  | labelPos   | "front", "rear", "frontrear", "top", "right", "left" or "none"
-string  | color      | Hexadecimal code or `@[definedColor]`
+Type                      | Attribute  | Comment
+--------------------------|------------|----------
+string                    | location   | name of the component/slot.
+string                    | type       | *deviceType* for device's slot.
+string                    | elemOrient | **Mandatory for rack slot.** "horizontal" or "vertical".
+float[]                   | elemPos    | [x,y,z]
+flaot[]                   | elemSize   | [width,depth,height]
+string                    | labelPos   | "front", "rear", "frontrear", "top", "right", "left" or "none"
+string                    | color      | Hexadecimal code or `@[definedColor]`.
+Dictionary<string,string> | attributes | Custom attributes for the component / Attributes for slot.
+string                    | factor     | **Blank for rack template.** Form factor of the device's slot.
 
 # Colors definition
 ```
