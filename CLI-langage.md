@@ -33,7 +33,7 @@
         - [Room](#room)
         - [Rack](#rack)
         - [Device](#Device)
-        - [Rack Group](#Rack-Group)
+        - [Group](#Group)
     - [Move a rack](#Move-a-rack)
 - [Manipulate UI](#Manipulate-UI)
     - [Enable/Disable wireframe mode](#Enable/Disable-wireframe-mode)
@@ -289,6 +289,12 @@ You can make the font bold, italic or change its color.
 ## Interact with objects
 The same way you can modify object's attributes, you can interact with them through specific commands.  
 
+- Load children of an OgreeObject
+Then connected to API, you can get 1 or 2 levels of children of an object. Asking 0 levels will unload all children.
+```
+[name].details=[0|1|2]
+```
+
 ### Room
 - Display or hide tiles name
 ```
@@ -337,10 +343,10 @@ The same way you can modify object's attributes, you can interact with them thro
 [name].localCS=[true|false]
 ```  
 
-### Rack Group
-- Display or hide contained racks
+### Group
+- Display or hide contained racks/devices
 ```
-[name].racks=[true|false]
+[name].content=[true|false]
 ```
 
 ## Move a rack
