@@ -32,8 +32,8 @@ color          | Hexadecimal code                | yes    |      |          |   
 orientation    | See below                       |        | yes  |          | yes  | yes  | yes    |       |
 posXY          | Serialized Vector2              |        |      | yes      | yes  | yes  |        |       |
 posXYUnit      | See below                       |        |      | yes      | yes  | yes  |        |       |
-posZ           |                                 |        |      | yes      | yes  | yes  |        |       |
-posZUnit       | See below                       |        |      | yes      | yes  | yes  |        |       |
+posZ           |                                 |        |      | yes      | yes  |      |        |       |
+posZUnit       | See below                       |        |      | yes      | yes  |      |        |       |
 size           | Serialized Vector2              |        |      | yes      | yes  | yes  | yes    |       |
 sizeUnit       | See below                       |        |      | yes      | yes  | yes  | yes    |       |
 height         |                                 |        |      | yes      | yes  | yes  | yes    |       |
