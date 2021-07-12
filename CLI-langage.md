@@ -133,7 +133,7 @@ Site must be child of a Tenant.
 
 ## Create a Building
 Building must be child of a Site.  
-*`[pos]` is a Vector3 [x,y,z] (m,m,m)  
+*`[pos]` is a Vector2 [x,y] (m,m)  
 `[size]` is a Vector3 [width,length,height] (m,m,m)*  
 ```
 +building:[name]@[pos]@[size]  
@@ -143,7 +143,7 @@ Building must be child of a Site.
 ## Create a Room
 Room must be child of a building.  
 Its name will be displayed in the center of the room in its local coordinates system.  
-*`[pos]` is a Vector3 [x,y,z] (m,m,m)  
+*`[pos]` is a Vector2 [x,y] (m,m)  
 `[size]` is a Vector3 [width,length,height] (m,m,m)
 `[template]` is the name of the room template  
 `[orientation]` is more precise than the building's one: you have to specify the direction of the rows/columns: [+/-X][+/-Y]. eg: +E+N or -W+S*  
