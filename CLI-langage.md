@@ -3,6 +3,7 @@
 - [Variables](#Variables)
     - [Set a variable](#Set-a-variable)
     - [Use a variable](#Use-a-variable)
+- [Comments](#Comments)
 - [Loading commands](#Loading-commands)
     - [Load commands from a text file](#Load-commands-from-a-text-file)
     - [Load template from JSON](#Load-template-from-JSON)
@@ -65,6 +66,13 @@
 ```
 ${[name]}
 ```  
+
+# Comments
+You can put comments in an .ocli file with the `//` indicator.
+```
+// This is a comment
++tn:example@ffffff // This is another comment
+```
 
 # Loading commands
 ## Load commands from a text file
