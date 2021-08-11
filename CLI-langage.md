@@ -40,6 +40,7 @@
     - [Enable/Disable wireframe mode](#Enable/Disable-wireframe-mode)
     - [Display infos panel](#Display-infos-panel)
     - [Display debug panel](#Display-debug-panel)
+    - [Highlight object](#Highlight-object)
 - [Manipulate camera](#Manipulate-camera)
     - [Move camera](#Move-camera)
     - [Translate camera](#Translate-camera)
@@ -387,6 +388,14 @@ ui.infos=[true|false]
 ```
 ui.debug=[true|false]
 ```  
+
+## Highlight object
+*This is a "toggle" command: use it to turn on/off the highlighting of an object.  
+If given object is hidden in its parent, the parent will be highlighted.*  
+```
+ui.highlight=[name]
+ui.hl=[name]
+```
 
 # Manipulate camera
 ## Move camera
