@@ -64,7 +64,7 @@ technical      | Serialized custom Vector4       |        |      |          | ye
 - room
 - rack
 - device
-- rackGroup
+- group
 - corridor
 
 ## Orientations
