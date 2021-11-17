@@ -164,7 +164,7 @@ Its name will be displayed in the center of the room in its local coordinates sy
 ```
 
 ## Create a Separator  
-A separator is a wire mesh wall inside a room.  
+A separator is a wire mesh wall inside a room. It have the same height as it's room's walls.  
 *`[pos1]` is a vector2 : the starting point of the separator in meter  
 `[pos1]` is a vector2 :the ending point of the separator in meter*  
 ```
