@@ -175,7 +175,7 @@ A separator is a wire mesh wall inside a room.
 ## Create a Rack
 Rack must be child of a room.  
 *`[pos]` is a Vector2 [x,y] (tile,tile) can be decimal or fraction. Can also be negative  
-`[size]` is a Vector3 [width,length,height (cm,cm,u)  
+`[size]` is a Vector3 [width,length,height] (cm,cm,u)  
 `[template]` is the name of the rack template  
 `[orientation]` is front|rear|left|right*  
 ```
