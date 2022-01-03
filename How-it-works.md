@@ -5,6 +5,7 @@
 - [Recognized values](#Recognized-values)
   - [Categories](#Categories)
   - [Orientations](#Orientations)
+  - [Floor units](#Floor-units)
   - [Units](#Units)
 
 # OgreeObject class
@@ -12,16 +13,16 @@ Every object we populate in OGrEE 3D is an OgreeObject.
 
 ## Standard attributes
 
-Type                        | Name          | Comment
-----------------------------|---------------|--------
-string                      | name          | The "short" name of the object
-string                      | hierarchyName | The "complete" name of the object, including hierarchy *(eg: tn.si.bd.ro.rk.dv)*
-string                      | id            | Given by server
-string                      | parentId      | The ID of the parent object
-string                      | category      | Must be part of the following list to be recognized
-List\<string\>              | description   | 
-string                      | domain        | The owner of the object
-Dictrionary<string, string> | attributes    | Non standard attributes
+Type                          | Name          | Comment
+------------------------------|---------------|--------
+string                        | name          | The "short" name of the object
+string                        | hierarchyName | The "complete" name of the object, including hierarchy *(eg: tn.si.bd.ro.rk.dv)*
+string                        | id            | Given by server
+string                        | parentId      | The ID of the parent object
+string                        | category      | Must be part of the following list to be recognized
+List\<string\>                | description   | 
+string                        | domain        | The owner of the object
+Dictrionary\<string, string\> | attributes    | Non standard attributes
 
 ## Non standard attributes
 - Some attributes are mandatory to create specific objects, but are non standard.  
@@ -37,6 +38,7 @@ sizeUnit       | See below                       |        |      | yes      | ye
 height         |                                 |        |      | yes      | yes  | yes  | yes    |       |
 heightUnit     | See below                       |        |      | yes      | yes  | yes  | yes    |       |
 template       |                                 |        |      |          | yes  | yes  | yes    |       |
+floorUnit      | See below                       |        |      |          | yes  |      |        |       |
 sizeU          | Optional if template if defined |        |      |          |      |      | yes    |       |
 slot           | Optional if posU if defined     |        |      |          |      |      | yes    |       |
 posU           | Optional if slot if defined     |        |      |          |      |      | yes    |       |
@@ -93,6 +95,11 @@ Depending of the object category, the orientation can have specific values.
 - rear
 - frontflipped
 - rearflipped
+
+## Floor units
+- t (tiles)
+- m (meters)
+- f (feet)
 
 ## Units
 - mm

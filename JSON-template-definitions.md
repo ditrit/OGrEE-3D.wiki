@@ -13,6 +13,7 @@
   "slug"          : "",
   "orientation"   : "",
   "sizeWDHm"      : [width,depth,height],
+  "floorUnit"     : "",
   "technicalArea" : [front,back,right,left],
   "reservedArea"  : [front,back,right,left],
   "separators"    : [
@@ -34,6 +35,7 @@ Type     | Attribute     | Comment
 string   | slug          | Name used for using the template, without spaces or points.
 string   | orientation   | List of possible orientations [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Orientations).
 float[]  | sizeWDHm      | Size of the room in meter.
+string   | floorUnit     | Unit used for placing objects in the room. List of possible units [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Floor-units).
 int[]    | technicalArea | Tiles used for the technical area.
 int[]    | reservedArea  | Tiles used for the reserved area.
 struct[] | separators    | Wire mesh walls ([See below](#Separators-definition)).

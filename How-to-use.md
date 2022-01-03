@@ -1,9 +1,10 @@
 # Contents
-- [Starting configuration](#Starting-configuration)
-  - [Config file](#Config-file)
-  - [Command line arguments](#Command-line-arguments)
-- [Populate objects](#Populate-objects)
-- [Object hierarchy](#Object-hierarchy)
+- [Contents](#contents)
+- [Starting configuration](#starting-configuration)
+  - [Config file](#config-file)
+  - [Command line arguments](#command-line-arguments)
+- [Populate objects](#populate-objects)
+- [Object hierarchy](#object-hierarchy)
 
 # Starting configuration
 
@@ -54,6 +55,10 @@ Tenant
              |  |_ Group
              |  |_ ...
              |_ ...
-             |_ Group
-             |_ Corridor
+             |_ Group                     \
+             |_ Corridor                  | 
+             |_ PowerPanel                |
+             |_ Separator                 | NO CHILDREN
+             |_ AirConditioningSystem     |
+             |_ Cabinet                   /
 ```

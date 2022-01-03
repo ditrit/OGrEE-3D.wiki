@@ -155,11 +155,12 @@ Its name will be displayed in the center of the room in its local coordinates sy
 *`[pos]` is a Vector2 [x,y] (m,m)  
 `[size]` is a Vector3 [width,length,height] (m,m,m)
 `[template]` is the name of the room template  
-`[orientation]` is more precise than the building's one: you have to specify the direction of the rows/columns: [+/-X][+/-Y]. eg: +E+N or -W+S*  
+`[orientation]` is more precise than the building's one: you have to specify the direction of the rows/columns: [+/-X][+/-Y]. eg: +E+N or -W+S  
+`[floorUnit]` is optionnal: by default set to "t" (tiles), can also be m (meters) or f (feet)*  
 ```
-+room:[name]@[pos]@[size]@[orientation]  
-+room:[name]@[pos]@[template]  
-+ro:[name]@[pos]@[size]@[orientation]
++room:[name]@[pos]@[size]@[orientation]@[floorUnit]  
++room:[name]@[pos]@[template]
++ro:[name]@[pos]@[size]@[orientation]@[floorUnit]  
 +ro:[name]@[pos]@[template]
 ```
 
