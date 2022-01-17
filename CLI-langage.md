@@ -18,7 +18,6 @@
     - [Create a Site](#Create-a-Site)
     - [Create a Building](#Create-a-Building)
     - [Create a Room](#Create-a-Room)
-    - [Create a Separator](#Create-a-Separator)
     - [Create a Rack](#Create-a-Rack)
     - [Create a Device](#Create-a-Device)
     - [Create a Group](#Create-a-Group)
@@ -26,6 +25,7 @@
 - [Set commands](#Set-commands)
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
+    - [Add a separator to a room](#Add-a-separator-to-a-room)
     - [Modify object’s attribute](#Modify-objects-attribute)
     - [Labels](#Labels)
         - [Choose Label](#Choose-Label)
@@ -164,15 +164,6 @@ Its name will be displayed in the center of the room in its local coordinates sy
 +ro:[name]@[pos]@[template]
 ```
 
-## Create a Separator  
-A separator is a wire mesh wall inside a room. It have the same height as it's room's walls.  
-*`[pos1]` is a vector2 : the starting point of the separator in meter  
-`[pos1]` is a vector2 :the ending point of the separator in meter*  
-```
-+separator:[name]@[pos1]@[pos2]
-+sp:[name]@[pos1]@[pos2]
-```  
-
 ## Create a Rack
 Rack must be child of a room.  
 *`[pos]` is a Vector2 [x,y] (tile,tile) can be decimal or fraction. Can also be negative  
@@ -254,6 +245,15 @@ You can modify areas only if the room has no racks in it.
 ```
 [room].areas=[reserved]@[technical]  
 ```
+
+## Add a separator to a room
+Add a separator (wired wall) inside a room.
+*`[startPos]` is a vector2: [x,y] (m,m)  
+`[endPos] is a vector2: [x,y] (m,m)`*  
+```
+[room].separator=[startPos]@[endPos]
+```
+It will add the given coordinates to `[room].attributes["separators"]` witch is a list of all its separators parameters
 
 ## Modify object's attribute
 Works with single or multi selection.  
