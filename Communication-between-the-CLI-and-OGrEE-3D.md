@@ -12,7 +12,7 @@ All data are given with a simple json structure:
 ```
 {
   "type" : "load template",
-  "data" : 
+  "data" : "JSON of the template (in API format)"
 }
 ```
 
@@ -46,7 +46,7 @@ All data are given with a simple json structure:
 ```
 {
   "type" : "create",
-  "data" : "SApiObject"
+  "data" : "JSON of the created object (in API format)"
 }
 ```
 
@@ -54,7 +54,7 @@ All data are given with a simple json structure:
 ```
 {
   "type" : "modify",
-  "data" : "SApiObjet"
+  "data" : "JSON of the created object (in API format)"
 }
 ```
 
