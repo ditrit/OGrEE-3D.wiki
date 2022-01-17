@@ -2,7 +2,7 @@
 - [Room template](#Room-template)
   - [Separators definition](#Separators-definition)
   - [Tiles definition](#Tiles-definition)
-  - [Aisles definition](#Aisles-definition)
+  - [Rows definition](#Rows-definition)
 - [Object template](#Object-template)
   - [Components/slots definition](#Componentsslots-definition)
 - [Colors definition](#Colors-definition)
@@ -25,7 +25,7 @@
   "tiles"         : [
       { ... }
   ],
-  "aisles"        : [
+  "rows"          : [
       { ... }
   ]
 }
@@ -41,21 +41,19 @@ int[]    | reservedArea  | Tiles used for the reserved area.
 struct[] | separators    | Wire mesh walls ([See below](#Separators-definition)).
 struct[] | colors        | Custom colors used only in the current json template. ([See below](#Colors-definition))
 struct[] | tiles         | Tiles definition. ([See below](#Tiles-definition))
-struct[] | aisles        | Not implemented yet. ([See below](#Aisles-definition))
+struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition))
 
 ## Separators definition
 ```
 {
-  "name"    : "",
-  "pos1XYm" : "",
-  "pos2XYm" : ""
+  "startPosXYm" : "",
+  "endPosXYm"   : ""
 }
 ```
 Type    | Attribute   | Comment
 --------|-------------|----------
-string  | name        | Name of the separator, without points.
-float[] | pos1XYm     | Starting point of the wall, in meters.
-float[] | pos2XYm     | Ending point of the wall, in meters.
+float[] | startPosXYm | Starting point of the wall, in meters.
+float[] | endPosXYm   | Ending point of the wall, in meters.
 
 ## Tiles definition
 ```
@@ -75,7 +73,7 @@ string | label     | Label displayed on the tile
 string | texture   | Texture to apply on the tile. Textures are loaded in the [config file](https://github.com/ditrit/OGREE-3D/wiki/How-to-use#Config-file).
 string | color     | Hexadecimal code or `@[definedColor]`.
 
-## Aisles definition
+## Rows definition
 ```
 {
   "name"        : "",
