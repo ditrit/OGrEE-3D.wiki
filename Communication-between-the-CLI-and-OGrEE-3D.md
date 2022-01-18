@@ -132,3 +132,4 @@ All data are given with a simple json structure:
   "rotation" : "{"x":999, "y":time}"
 }
 ```
+This one is a "hack" to keep the same data structure as the other camera commands: rotation.x = 999 is used as a keycode for rotation.y = time to wait.
