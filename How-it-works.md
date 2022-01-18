@@ -47,16 +47,20 @@ temperature    | cold or warm                                  |        |      |
 
 - Some other attributes arn't mandatory but have an inpact in the objects.
 
-Name           | Comment                                                 | tenant | site | building | room | rack | device | group | corridor
----------------|---------------------------------------------------------|--------|------|----------|------|------|--------|-------|---------
-color          | Hexadecimal code                                        |        |      |          |      | yes  | yes    | yes   |
-usableColor    | Hexadecimal code                                        |        | yes  |          |      |      |        |       |
-reservedColor  | Hexadecimal code                                        |        | yes  |          |      |      |        |       |
-technicalColor | Hexadecimal code                                        |        | yes  |          |      |      |        |       |
-reserved       | Serialized custom Vector4                               |        |      |          | yes  |      |        |       |
-technical      | Serialized custom Vector4                               |        |      |          | yes  |      |        |       |
-separators     | List of separators parameters in format *[start]@[end]* |        |      |          | yes  |      |        |       |
+Name           | Comment                            | tenant | site | building | room | rack | device | group | corridor
+---------------|------------------------------------|--------|------|----------|------|------|--------|-------|---------
+color          | Hexadecimal code                   |        |      |          |      | yes  | yes    | yes   |
+usableColor    | Hexadecimal code                   |        | yes  |          |      |      |        |       |
+reservedColor  | Hexadecimal code                   |        | yes  |          |      |      |        |       |
+technicalColor | Hexadecimal code                   |        | yes  |          |      |      |        |       |
+reserved       | Serialized custom Vector4          |        |      |          | yes  |      |        |       |
+technical      | Serialized custom Vector4          |        |      |          | yes  |      |        |       |
+separators     | Serialized list of separators\*    |        |      |          | yes  |      |        |       |
+tiles          | Serialized list of tiles\*         |        |      |          | yes  |      |        |       |
+rows           | Serialized list of rows\*          |        |      |          | yes  |      |        |       |
+customColors   | Serialized list of custom colors\* |        |      |          | yes  |      |        |       |
 
+\* More details [here](https://github.com/ditrit/OGrEE-3D/wiki/JSON-template-definitions#room-template)
 
 - You can also add any custom attribute in `object.attributes`.
 
