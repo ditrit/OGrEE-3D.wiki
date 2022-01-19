@@ -229,9 +229,9 @@ A corridor is a cold or warm corridor.
 You have to modify an object in the same file than its creation.   
 ## Set colors for zones of all rooms in a datacenter
 ```
-[datacenter].usableColor=[color]
-[datacenter].reservedColor=[color]
-[datacenter].technicalColor=[color]
+[datacenter]:usableColor=[color]
+[datacenter]:reservedColor=[color]
+[datacenter]:technicalColor=[color]
 ```  
 
 ## Set reserved and technical zones of a room  
@@ -243,7 +243,7 @@ You can modify areas only if the room has no racks in it.
 *`[reserved]` is a vector4: [front,back,right,left] (tile,tile,tile,tile)  
 `[technical]` is a vector4: [front,back,right,left] (tile,tile,tile,tile)*  
 ```
-[room].areas=[reserved]@[technical]  
+[room]:areas=[reserved]@[technical]  
 ```
 
 ## Add a separator to a room
@@ -251,7 +251,7 @@ Add a separator (wired wall) inside a room.
 *`[startPos]` is a vector2: [x,y] (m,m)  
 `[endPos] is a vector2: [x,y] (m,m)`*  
 ```
-[room].separator=[startPos]@[endPos]
+[room]:separator=[startPos]@[endPos]
 ```
 It will add the given coordinates to `[room].attributes["separators"]` witch is a list of all its separators parameters
 
@@ -259,21 +259,21 @@ It will add the given coordinates to `[room].attributes["separators"]` witch is 
 Works with single or multi selection.  
 *`[name]` can be `selection` or `_` for modifying selected objects attributes*  
 ```  
-[name].[attribute]=[value]
+[name]:[attribute]=[value]
 
-selection.[attribute]=[value]
-_.[attribute]=[value]
+selection:[attribute]=[value]
+_:[attribute]=[value]
 ```  
 
 - Object's domain can be changed recursively for changing all it's children's domains at the same time.  
 ```
-[name].domain=[value]@recursive
+[name]:domain=[value]@recursive
 ```  
 
 - Object's description attribute is a list: you have to use an index to fill one.  
 ```
-[name].description1=[value]
-[name].description[N]=[value] where [N] is an index, starting at 1
+[name]:description1=[value]
+[name]:description[N]=[value] where [N] is an index, starting at 1
 ```
 
 ## Labels
@@ -284,16 +284,16 @@ The default label is the object's name.
 You can change the label by a string or with a choosen attribute:  
 *`#[attribute]` is one of the attribute of the object. If `description`, it will display all descriptions. To display a specific description, use `description[N]` where N is the index of the wanted description.*  
 ```
-[name].label=#[attribute]
-[name].label=[string]
+[name]:label=#[attribute]
+[name]:label=[string]
 ```
 
 ### Modify label's font
 You can make the font bold, italic or change its color.  
 ```
-[name].labelFont=bold           //will toggle bold
-[name].labelFont=italic         //will toggle bold
-[name].labelFont=color@[color]  
+[name]:labelFont=bold           //will toggle bold
+[name]:labelFont=italic         //will toggle bold
+[name]:labelFont=color@[color]  
 ```
 
 ## Interact with objects
@@ -302,61 +302,61 @@ The same way you can modify object's attributes, you can interact with them thro
 - Load children of an OgreeObject
 Then connected to API, you can get 1 or 2 levels of children of an object. Asking 0 levels will unload all children.
 ```
-[name].details=[0|1|2]
+[name]:details=[0|1|2]
 ```
 
 ### Room
 - Display or hide tiles name
 ```
-[name].tilesName=[true|false]
+[name]:tilesName=[true|false]
 ```  
 
 - Display or hide colors and textures  
 ```
-[name].tilesColor=[true|false]
+[name]:tilesColor=[true|false]
 ```  
 
 ### Rack  
 - Display or hide rack's box. This will also affect its label  
 ```
-[name].alpha=[true|false]
+[name]:alpha=[true|false]
 ```  
 
 - Display or hide rack's U helpers to simply identify objects in a rack.  
 ```
-[name].U=[true|false]
+[name]:U=[true|false]
 ```  
 
 - Display or hide rack's slots
 ```
-[name].slots=[true|false]
+[name]:slots=[true|false]
 ```  
 
 - Display or hide rack's local coordinate system
 ```
-[name].localCS=[true|false]
+[name]:localCS=[true|false]
 ```  
 
 ### Device  
 - Display or hide device's box. This will also affect its label  
 ```
-[name].alpha=[true|false]
+[name]:alpha=[true|false]
 ```  
 
 - Display or hide device's slots
 ```
-[name].slots=[true|false]
+[name]:slots=[true|false]
 ```  
 
 - Display or hide device's local coordinate system
 ```
-[name].localCS=[true|false]
+[name]:localCS=[true|false]
 ```  
 
 ### Group
 - Display or hide contained racks/devices
 ```
-[name].content=[true|false]
+[name]:content=[true|false]
 ```
 
 ## Move a rack
