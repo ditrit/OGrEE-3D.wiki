@@ -56,12 +56,31 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 ```
 
 ## Modify an object
+Corresponding CLI command [here]()
 ```
 {
   "type" : "modify",
   "data" : "JSON of the created object (in API format)"
 }
 ```
+
+Some keywords are used only for interacting with OGrEE 3D
+- [Labels commands](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#labels)
+- [Interaction with objects](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#interact-with-objects)
+```
+{
+  "type" : "interact",
+  "data" : Serialiazd interact instruction
+}
+```
+```
+{
+  "id" : "id of the targeted object",  //eg: "rackId"
+  "param" : "The interaction keyword", //eg: "slots"
+  "value" : "The value to set"         //eg: "false"
+}
+```
+
 
 # Manipulate UI
 Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-ui)
