@@ -8,6 +8,9 @@ All data are given with a simple json structure:
 }
 ``` 
 
+# Login
+*To be defined*
+
 # Load a template
 Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#load-template-from-json)
 ```
