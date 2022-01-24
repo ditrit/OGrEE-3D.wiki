@@ -9,6 +9,7 @@ All data are given with a simple json structure:
 ``` 
 
 # Load a template
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#load-template-from-json)
 ```
 {
   "type" : "load template",
@@ -18,6 +19,7 @@ All data are given with a simple json structure:
 
 # Hierarchy commands
 ## Select an object
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#select-an-object)
 ```
 {
   "type" : "select",
@@ -26,6 +28,7 @@ All data are given with a simple json structure:
 ```
 
 ## Delete an object
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#delete-object)
 ```
 {
   "type" : "delete",
@@ -34,6 +37,7 @@ All data are given with a simple json structure:
 ```
 
 ## Focus an object
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#focus-an-object)
 ```
 {
   "type" : "focus",
@@ -42,6 +46,7 @@ All data are given with a simple json structure:
 ```
 
 # Objects manipulation
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#create-commands)
 ## Create an object
 ```
 {
@@ -59,6 +64,7 @@ All data are given with a simple json structure:
 ```
 
 # Manipulate UI
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-ui)
 ```
 {
   "type" : "ui",
@@ -99,6 +105,7 @@ All data are given with a simple json structure:
 ```
 
 # Manipulate camera
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-camera)
 ```
 {
   "type" : "camera",
