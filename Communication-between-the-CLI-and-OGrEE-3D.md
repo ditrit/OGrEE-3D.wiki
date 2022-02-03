@@ -4,23 +4,29 @@ All data are given with a simple json structure:
 ```
 {
   "type" : "keyword",
-  "data" : "serialized corresponding data structure"
+  "data" : <serialized corresponding data structure>
 }
 ``` 
+The keyword will identify which type of data is given, in order to deserialize it with the corresponding structure.
+Data content will always be a serialized structure or the id of the concerned object.
+
 
 # Login
 *To be defined*
 
 # Load a template
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#load-template-from-json)
+
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#load-template-from-json).
 ```
 {
   "type" : "load template",
-  "data" : "JSON of the template (in API format)"
+  "data" : <JSON of the template>
 }
 ```
+JSON Template structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/JSON-template-definitions).
 
 # Hierarchy commands
+
 ## Select an object
 Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#select-an-object)
 ```
@@ -49,38 +55,45 @@ Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-lan
 ```
 
 # Objects manipulation
+
+## Create commands
 Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#create-commands)
-## Create an object
 ```
 {
   "type" : "create",
-  "data" : "JSON of the created object (in API format)"
+  "data" : <JSON of the created object>
 }
 ```
+JSON object structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/How-it-works#ogreeobject-class).
 
-## Modify an object
-Corresponding CLI command [here]()
+## Set commands
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#Set-commands)
+
+### Modify an object
 ```
 {
   "type" : "modify",
-  "data" : "JSON of the created object (in API format)"
+  "data" : <JSON of the created object>
 }
 ```
+JSON object structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/How-it-works#ogreeobject-class)
 
+### Interact with an object
 Some keywords are used only for interacting with OGrEE 3D
 - [Labels commands](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#labels)
 - [Interaction with objects](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#interact-with-objects)
 ```
 {
   "type" : "interact",
-  "data" : Serialiazd interact instruction
+  "data" : <Serialiazd interact instruction>
 }
 ```
+- Structure of an interact data:
 ```
 {
-  "id" : "id of the targeted object",  //eg: "rackId"
-  "param" : "The interaction keyword", //eg: "slots"
-  "value" : "The value to set"         //eg: "false"
+  "id"    : "id of the targeted object",  //eg: "rackId"
+  "param" : "The interaction keyword",    //eg: "slots"
+  "value" : "The value to set"            //eg: "false"
 }
 ```
 
@@ -90,39 +103,39 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 ```
 {
   "type" : "ui",
-  "data" : Serialized UI instruction
+  "data" : <Serialized UI instruction>
 }
 ```
-
-## Delay
+Possible UI instructions:
+- Delay
 ```
 {
   "command" : "delay",
-  "data" : "time" 
+  "data"    : "time" 
 }
 ```
 
-## Infos panel
+- Infos panel
 ```
 {
   "command" : "infos",
-  "data" : "true|false" 
+  "data"    : "true|false" 
 }
 ```
 
-## Debug panel
+- Debug panel
 ```
 {
   "command" : "debug",
-  "data" : "true|false" 
+  "data"    : "true|false" 
 }
 ```
 
-## Highlight an object
+- Highlight an object
 ```
 {
   "command" : "highlight",
-  "data" : "id of the object to highlight" 
+  "data"    : "id of the object to highlight" 
 }
 ```
 
@@ -131,32 +144,42 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 ```
 {
   "type" : "camera",
-  "data" : Serialized camera instruction
+  "data" : <Serialized camera instruction>
+}
+```
+A camera instruction is:
+```
+{
+  "command"  : "",
+  "position" : <Serialized Vector3>,
+  "rotation" : <Serialized Vector2>
 }
 ```
 
-## Move
+Possible camera instructions:
+
+- Move
 ```
 {
-  "command" : "move",
+  "command"  : "move",
   "position" : "{"x":posX, "y":posY, "z":posZ}",
   "rotation" : "{"x":rotX, "y":rotY}"
 }
 ```
 
-## Translate
+- Translate
 ```
 {
-  "command" : "translate",
+  "command"  : "translate",
   "position" : "{"x":posX, "y":posY, "z":posZ}",
   "rotation" : "{"x":rotX, "y":rotY}"
 }
 ```
 
-## Wait 
+- Wait 
 ```
 {
-  "command" : "wait",
+  "command"  : "wait",
   "position" : null,
   "rotation" : "{"x":999, "y":time}"
 }
