@@ -45,7 +45,7 @@ posU           | Optional if slot if defined                   |        |      |
 content        | All list for group, only corners for corridor |        |      |          |      |      |        | yes   | yes
 temperature    | cold or warm                                  |        |      |          |      |      |        |       | yes
 
-- Some other attributes arn't mandatory but have an inpact in the objects.
+- Some other attributes aren't mandatory but have an inpact in the objects.
 
 Name           | Comment                            | tenant | site | building | room | rack | device | group | corridor
 ---------------|------------------------------------|--------|------|----------|------|------|--------|-------|---------
