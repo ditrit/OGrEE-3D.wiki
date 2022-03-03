@@ -12,7 +12,21 @@ Data content will always be a serialized structure or the id of the concerned ob
 
 
 # Login
-*To be defined*
+```
+{
+  "type" : "login",
+  "data" : <serialized login data>
+}
+```
+
+- login data:
+```
+{
+  "api_url" : "",
+  "api_token : ""
+}
+```
+These values will override/replace the ones given in config.json.
 
 # Load a template
 
@@ -85,7 +99,7 @@ Some keywords are used only for interacting with OGrEE 3D
 ```
 {
   "type" : "interact",
-  "data" : <Serialiazd interact instruction>
+  "data" : <Serialiazed interact instruction>
 }
 ```
 - Structure of an interact data:
