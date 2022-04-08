@@ -15,7 +15,7 @@ Data content will always be a serialized structure or the id of the concerned ob
 ```
 {
   "type" : "login",
-  "data" : <serialized login data>
+  "data" : <login data>
 }
 ```
 
@@ -99,7 +99,7 @@ Some keywords are used only for interacting with OGrEE 3D
 ```
 {
   "type" : "interact",
-  "data" : <Serialiazed interact instruction>
+  "data" : <interact instruction>
 }
 ```
 - Structure of an interact data:
@@ -117,7 +117,7 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 ```
 {
   "type" : "ui",
-  "data" : <Serialized UI instruction>
+  "data" : <UI instruction>
 }
 ```
 Possible UI instructions:
@@ -158,7 +158,7 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 ```
 {
   "type" : "camera",
-  "data" : <Serialized camera instruction>
+  "data" : <camera instruction>
 }
 ```
 A camera instruction is:
