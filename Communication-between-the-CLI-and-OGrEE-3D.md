@@ -87,7 +87,7 @@ Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-lan
 ```
 {
   "type" : "modify",
-  "data" : <JSON of the created object>
+  "data" : <JSON of the updated object>
 }
 ```
 JSON object structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/How-it-works#ogreeobject-class)
