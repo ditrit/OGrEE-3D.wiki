@@ -184,12 +184,12 @@ A chassis is a *parent* device racked at a defined U position.
 `[slot]` is the name of the slot in which you want to place the device  
 `[template]` is the name of the device template  
 `[side]` is from which side you can see the device if not "fullsize". This value is for overriding the one defined in the template. It can be front | rear | frontflipped | rearflipped*  
-If the parent rack has slots:  
+If the parent rack doesn't have slots:  
 ```
 +device:[name]@[posU]@[sizeU]
 +device:[name]@[posU]@[template]
 ```
-If the parent rack doesn't have slots:
+If the parent rack has slots:
 ```
 +device:[name]@[slot]@[sizeU]
 +device:[name]@[slot]@[template]
