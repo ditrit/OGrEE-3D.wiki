@@ -194,7 +194,7 @@ Possible camera instructions:
 ```
 {
   "command"  : "wait",
-  "position" : null,
+  "position" : "{"x":0, "y":0, "z":0}",
   "rotation" : "{"x":999, "y":time}"
 }
 ```
