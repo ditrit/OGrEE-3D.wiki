@@ -13,3 +13,7 @@ For children of the focused object
 - translate on x, y, z axis (drag / pinch)
 
 Inputs in *Edit* mode are to be defined
+
+**Edit 11/05:**  
+In XR versions, use *Bounds control* for modifying objects:  
+https://docs.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/features/ux-building-blocks/bounds-control?view=mrtkunity-2021-05 
