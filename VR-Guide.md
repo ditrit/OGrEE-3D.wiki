@@ -73,4 +73,4 @@ Not used, attempt to detect the end of a movement (does not work for the moment)
 Resets the size of the hand menu to its initial value when it is recalled in front of the user.
 
 ## VR prefabs
-All prefabs and non-scripted VR objects are stored in _Assets/MixedRealityToolkit.Generated_.
+All prefabs and non-script VR objects are stored in _Assets/MixedRealityToolkit.Generated_.
