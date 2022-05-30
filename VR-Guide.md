@@ -23,18 +23,28 @@ When an object is in Edit mode, the children of the object are always displayed 
 
 ## Buttons description
 ### Edit button
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/EditButton.png"  width="100" />
+
 The Edit button appears when the selected object is in focus and switches to [Edit mode](#edit).
 
 ### Focus button
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/FocusButton.png"  width="100" />
+
 The focus button allows to [focus](#focus) on the selected object.
 
 ### Parent selection button
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/SelectParentButton.png"  width="100" />
+
 The parent selection button allows you to [select](#select) the father of the selected object, except if the latter is a rack. In this case, the rack will simply be deselected.
 
 ### Reset button
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/ResetButton.png"  width="100" />
+
 The Reset button resets the positions of the direct children of the selected object as well as its own position. This button cancels all manipulations made in Edit and Focus modes.
 
 ### Switch button
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/example.svg"  width="100" />
+
 The switch button is used to change the [selectable face](#general-notions) of the objects, which is the one that the buttons overlay. It is useful when the object has been rotated 180 degrees in [Edit mode](#edit).
 
 # Developer's guide
