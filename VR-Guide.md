@@ -43,7 +43,7 @@ The parent selection button allows you to [select](#select) the father of the se
 The Reset button resets the positions of the direct children of the selected object as well as its own position. This button cancels all manipulations made in Edit and Focus modes.
 
 ### Switch button
-<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/example.svg"  width="100" />
+<img src="https://github.com/ditrit/OGrEE-3D/blob/dev-vr/pictures_wiki/SwitchButton.png"  width="100" />
 
 The switch button is used to change the [selectable face](#general-notions) of the objects, which is the one that the buttons overlay. It is useful when the object has been rotated 180 degrees in [Edit mode](#edit).
 
