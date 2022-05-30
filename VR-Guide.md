@@ -66,8 +66,8 @@ Handles the [selection](#select) of objects when they are touched as well as the
 ### HandInteractionSelectable
 Pattern of the touch management script, not used.
 
-### MixedRealityPointerHandler
-Not used, attempt to detect the end of a movement (does not work for the moment).
+### RackRotationHandler
+In [Edit mode](#edit), detects if a rack is grabbed and stops it from rotating as long as he stays grabbed.
 
 ### ScaleBehaviour
 Resets the size of the hand menu to its initial value when it is recalled in front of the user.
