@@ -54,33 +54,43 @@ The switch button is used to change the [selectable face](#general-notions) of t
 ### FocusHandler
 The [focus, selection and edit](#modes-description) mode changes are handled in the FocusHandler and are not yet integrated in the PC version.
 
-### GameManager
-The function of the API connection button has been changed to automatically load the (temporary) test room.
-
 ### Events/AllEvent
 Added ChangeOrientationEvent, EditModeInEvent and EditModeOutEvent.
 
-## Added scripts for VR
-All the scripts added for VR are in the VR folder.
+## Added scripts for XR and VR
+All the scripts added for VR are in the _XR_ and _XR/VR_ folders.
 
-### ButtonManager
+### XR
+
+#### ButtonManager
 Manages the positioning and the behavior of the buttons, contains the functions called when a button is clicked.
 
-### GestureHandler
-Not used, attempt to detect the end of a movement (does not work for the moment).
-
-### HandInteractionHandler
+#### HandInteractionHandler
 Is made to handle all actions resulting from touching an object, only selecting exists for the moment.
 Handles the [selection](#select) of objects when they are touched as well as the assignment of the interactable face in the case of a rack.
 
-### HandInteractionSelectable
-Pattern of the touch management script, not used.
-
-### RackRotationHandler
-In [Edit mode](#edit), detects if a rack is grabbed and stops it from rotating as long as he stays grabbed.
-
-### ScaleBehaviour
+#### ScaleBehaviour
 Resets the size of the hand menu to its initial value when it is recalled in front of the user.
 
+### VR
+
+#### APIMenuHandler
+Child class of GridMenuHandler, handles the menu for loading objects via the API.
+
+#### GestureHandler
+Not used, attempt to detect the end of a movement (does not work for the moment).
+
+#### RackRotationHandler
+In [Edit mode](#edit), detects if a rack is grabbed and stops it from rotating as long as he stays grabbed.
+
+#### RoomTpMenuHandler
+Child class of GridMenuHandler, handles the menu for teleporting to loaded rooms.
+
+#### Tutorial
+Allows you to create a tutorial via the editor.
+
+#### TutorialEditor
+Manages the custom display of Tutorial.cs.
+
 ## VR prefabs
-All prefabs and non-script VR objects are stored in _Assets/MixedRealityToolkit.Generated_.
+All prefabs and non-script VR objects are stored in _Assets/MixedRealityToolkit.Generated_, _Prefabs/XR_ and _Prefabs/XR/VR_.
