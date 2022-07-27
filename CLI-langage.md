@@ -37,7 +37,7 @@
         - [Group](#Group)
     - [Move a rack](#Move-a-rack)
 - [Manipulate UI](#Manipulate-UI)
-    - [Enable/Disable wireframe mode](#Enable/Disable-wireframe-mode)
+    - [Delay commands](#Delay-commands)
     - [Display infos panel](#Display-infos-panel)
     - [Display debug panel](#Display-debug-panel)
     - [Highlight object](#Highlight-object)
@@ -373,11 +373,6 @@ If `@relative`, `[pos]` is the offset to apply to the rack instead*
 You can put delay before each command: up to 2 seconds.  
 ```
 ui.delay=[time]
-```  
-
-## Enable/Disable wireframe mode
-```
-ui.wireframe=[true|false]
 ```  
 
 ## Display infos panel
