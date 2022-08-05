@@ -23,21 +23,19 @@ When an object is in Edit mode, the children of the object are always displayed 
 ## Buttons description
 ### Edit button
 
-<img src="https://user-images.githubusercontent.com/91050310/182887551-425aa975-b0e2-4de8-be4d-5e941cffe3cf.png"  width="100"  />
-
-
+<img src="https://user-images.githubusercontent.com/91050310/183060551-7d69fa97-8050-476a-b939-d6b7cd15bd41.png"  width="300"  />
 
 The Edit button appears when the selected object is in focus and switches to [Edit mode](#edit).
 
 ### Focus button
 
-<img src="https://user-images.githubusercontent.com/91050310/182886787-b0f6717b-048a-4a3e-a112-ed26005bc78a.png"  width="100" />
+<img src="https://user-images.githubusercontent.com/91050310/183060534-cd33d9ca-b23d-4d21-869d-dc7f2ce7df34.png"  width="300" />
 
 The focus button allows to [focus](#focus) on the selected object.
 
 ### Parent selection button
 
-<img src="https://user-images.githubusercontent.com/91050310/182886862-481282e4-2472-40df-83b6-0ec33a87308e.png"  width="100">
+<img src="https://user-images.githubusercontent.com/91050310/183060696-78a69ec7-b34e-413d-aea6-a32f8816394e.png"  width="300">
 
 The parent selection button allows you to [select](#select) the father of the selected object, except if the latter is a rack. In this case, the rack will simply be deselected.
 
