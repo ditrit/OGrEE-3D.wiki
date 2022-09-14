@@ -2,6 +2,8 @@
 - [Contents](#contents)
 - [Starting configuration](#starting-configuration)
   - [Config file](#config-file)
+    - [Specific *colors* values](#Specific-colors-values)
+    - [Default config file](#Default-config-file)
   - [Command line arguments](#command-line-arguments)
 - [Populate objects](#populate-objects)
 - [Object hierarchy](#object-hierarchy)
@@ -10,13 +12,57 @@
 
 ## Config file
 In the "*OGREE 3D_Data*" folder, we can find "*config.json*".  
-Name       | Value            | Comment
------------|------------------|---
-verbose    | true or false    |
-fullscreen | true or false    |
-textures   | name:path        | <path> can be a local file or an url 
-api_url    | url              |
-api_token  | id token for api | 
+Name         | Value (strings)                            | Comment
+-------------|--------------------------------------------|---
+verbose      | true or false                              |
+fullscreen   | true or false                              |
+cachePath    | Path of the cache directory                | Will store log.txt and fbx files
+cacheLimitMo | Limit size of the cache directory          | 
+cliPort      | The port use for TCP connection to the CLI | 
+textures     | List of name:path                          | <path> can be a local file or an url 
+colors       | List of name:value                         | Values, #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
+api_url      | url                                        |
+api_token    | id token for api                           | 
+
+### Specific *colors* values
+Some *colors* values have a direct impact for the 3D client UI
+Value         | Comment
+--------------|---
+selection     | Color for a rack or a device when it's selected
+edit          | Color for a rack or a device when it's in edit mode
+focus         | Color for a rack or a device when it's in focus mode
+highlight     | Color for a rack or a device when it's highlighted
+usableZone    | Default color for usable zones in rooms
+reservedZone  | Default color for reserved zones in rooms
+technicalZone | Default color for technical zones in rooms
+
+### Default config file
+```json
+{
+    "verbose": "true",
+    "fullscreen": "false",
+    "cachePath": "C:/",
+    "cacheLimitMo": "100",
+    "cliPort": "5500",
+    "textures": {
+        "perf22": "https://raw.githubusercontent.com/ditrit/OGREE-3D/master/Assets/Resources/Textures/TilePerf22.png",
+        "perf29": "https://raw.githubusercontent.com/ditrit/OGREE-3D/master/Assets/Resources/Textures/TilePerf29.png"
+    },
+    "colors": {
+        "selection": "#21FF00",
+        "edit": "#C900FF",
+        "focus": "#FF9F00",
+        "highlight": "#00D5FF",
+
+        "usableZone": "#DBEDF2",
+        "reservedZone": "#F2F2F2",
+        "technicalZone": "#EBF2DE"
+    },
+
+    "api_url": "",
+    "api_token": ""
+}
+```
 
 ## Command line arguments
 Each config file parameter can be overrided with a command line argument
@@ -55,10 +101,10 @@ Tenant
              |  |_ Group
              |  |_ ...
              |_ ...
-             |_ Group                     \
-             |_ Corridor                  | 
-             |_ PowerPanel                |
-             |_ Separator                 | NO CHILDREN
-             |_ AirConditioningSystem     |
-             |_ Cabinet                   /
+             |_ Group                      \
+             |_ Corridor                   | 
+             |_ PowerPanel*                | NO CHILDREN
+             |_ AirConditioningSystem*     |
+             |_ Cabinet*                   /
 ```
+* Not yet implemented
