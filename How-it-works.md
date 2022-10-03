@@ -16,7 +16,7 @@ Every object we populate in OGrEE 3D is an OgreeObject.
 Type                          | Name          | Comment
 ------------------------------|---------------|--------
 string                        | name          | The "short" name of the object
-string                        | hierarchyName | The "complete" name of the object, including hierarchy *(eg: tn.si.bd.ro.rk.dv)*
+string                        | hierarchyName | **ONLY IN 3D CLIENT** The "complete" name of the object, including hierarchy *(eg: tn.si.bd.ro.rk.dv)*
 string                        | id            | Given by server
 string                        | parentId      | The ID of the parent object
 string                        | category      | Must be part of the following list to be recognized
