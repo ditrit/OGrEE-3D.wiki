@@ -55,7 +55,7 @@
 
 # Glossary
 `[name]` is case sensitive. It include the whole path of the object (for example: `tn.si.bd.ro.rk`)  
-`[orientation]` is a definition of an orthonormal with cardinal points (+x,+y, anti-clockwise): **EN**, **NW**, **WS**, **SE**
+`[orientation]` is a definition of an orthonormal with cardinal points (+x,+y, anti-clockwise): **EN**, **NW**, **WS**, **SE**  
 `[color]` is a hexadecimal code (*ffffff*)  
 
 # Variables
