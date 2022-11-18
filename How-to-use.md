@@ -12,17 +12,25 @@
 
 ## Config file
 In the "*OGREE 3D_Data*" folder, we can find "*config.json*".  
-Name         | Value (strings)                            | Comment
--------------|--------------------------------------------|---
-verbose      | true or false                              |
-fullscreen   | true or false                              |
-cachePath    | Path of the cache directory                | Will store log.txt and fbx files
-cacheLimitMo | Limit size of the cache directory          | 
-cliPort      | The port use for TCP connection to the CLI | 
-textures     | List of name:path                          | <path> can be a local file or an url 
-colors       | List of name:value                         | Values, #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
-api_url      | url                                        |
-api_token    | id token for api                           | 
+Name                     |Type           |Value                                                     | Comment
+-------------------------|---------------|----------------------------------------------------------|---
+verbose                  |**bool**       |                                                          |
+fullscreen               |**bool**       |                                                          |
+cachePath                |**string**     |Path of the cache directory                               | Will store log.txt and fbx files
+cacheLimitMo             |**int**        |Limit size of the cache directory                         | 
+cliPort                  |**int**        |The port use for TCP connection to the CLI                | 
+textures                 |**dictionnary**|name:path                                                 | <path> can be a local file or an url 
+colors                   |**dictionnary**|name:value                                                | Values, #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
+apiUrl                   |**string**     |URL of the api                                            |
+apiToken                 |**string**     |id token for api                                          | 
+temperatureMinC          |**int**        |minimum temperature value, Celsius                        |
+temperatureMaxC          |**int**        |maximum temperature value, Celsius                        |
+temperatureMinF          |**int**        |minimum temperature value, Fahrenheit                     | 
+temperatureMaxF          |**int**        |maximum temperature value, Fahrenheit                     |
+customTemperatureGradient|**int[int[4]]**|colors to be in a custom gradient used to show temperature|first three digits are RGB values(0-255), last  digit is the position of the color in the gradient (0[left]-100[right])*
+useCustomGradient        |**bool**       |                                                          | 
+
+*Ex : `[[0,0,255,0],[255,0,0,100],[255,255,0,50]]` creates a gradient with blue on the far left, yellow in the middle and red on the far right.
 
 ### Specific *colors* values
 Some *colors* values have a direct impact for the 3D client UI
