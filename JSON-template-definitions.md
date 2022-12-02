@@ -53,8 +53,9 @@ struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition)
 ```
 Type    | Attribute   | Comment
 --------|-------------|----------
-float[] | startPosXYm | Starting point of the wall, in meters.
-float[] | endPosXYm   | Ending point of the wall, in meters.
+float[] | startPosXYm | Starting point of the wall, [x, y] in meters.
+float[] | endPosXYm   | Ending point of the wall, [x, y] in meters.
+string  | type        | "wireframe" or "plain": how is it displayed in the 3D Client
 
 ## Tiles definition
 ```json
