@@ -44,10 +44,11 @@ struct[] | tiles         | Tiles definition. ([See below](#Tiles-definition))
 struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition))
 
 ## Separators definition
-```
+```json
 {
   "startPosXYm" : "",
-  "endPosXYm"   : ""
+  "endPosXYm"   : "",
+  "type"        : "wireframe|plain"
 }
 ```
 Type    | Attribute   | Comment
@@ -56,7 +57,7 @@ float[] | startPosXYm | Starting point of the wall, in meters.
 float[] | endPosXYm   | Ending point of the wall, in meters.
 
 ## Tiles definition
-```
+```json
 {
   "location" : "",
   "name"     : "",
@@ -74,7 +75,7 @@ string | texture   | Texture to apply on the tile. Textures are loaded in the [c
 string | color     | Hexadecimal code or `@[definedColor]`.
 
 ## Rows definition
-```
+```json
 {
   "name"        : "",
   "locationY"   : "",
@@ -151,7 +152,7 @@ Dictionary<string,string> | attributes | Custom attributes for the component / A
 string                    | factor     | **Blank for rack template.** Form factor of the device's slot.
 
 # Colors definition
-```
+```json
 {
   "name"  : "",
   "value" : ""
