@@ -21,6 +21,7 @@ cacheLimitMo             |**int**        |Limit size of the cache directory     
 cliPort                  |**int**        |The port use for TCP connection to the CLI                | 
 textures                 |**dictionnary**|name:path                                                 | <path> can be a local file or an url 
 colors                   |**dictionnary**|name:value                                                | Values, #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
+alphaOnInteract          |**int**        |percentage of opacity when the object is selected/focused/edited/highlighted | From 0 (invisible) to 100 (no opacity)
 apiUrl                   |**string**     |URL of the api                                            |
 apiToken                 |**string**     |id token for api                                          | 
 temperatureMinC          |**int**        |minimum temperature value, Celsius                        |
