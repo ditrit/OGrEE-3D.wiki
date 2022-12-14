@@ -27,7 +27,8 @@
   ],
   "rows"          : [
       { ... }
-  ]
+  ],
+  "tileAngle"     : 0
 }
 ```  
 Type     | Attribute     | Comment
@@ -42,7 +43,7 @@ struct[] | separators    | Wire mesh walls ([See below](#Separators-definition))
 struct[] | colors        | Custom colors used only in the current json template. ([See below](#Colors-definition))
 struct[] | tiles         | Tiles definition. ([See below](#Tiles-definition))
 struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition))
-
+float    | tileAngle     | rotation angle of all tiles
 ## Separators definition
 ```json
 {
