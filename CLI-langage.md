@@ -247,11 +247,12 @@ You can modify areas only if the room has no racks in it.
 ```
 
 ## Add a separator to a room
-Add a separator (wired wall) inside a room.
+Add a separator (wired wall) inside a room.  
 *`[startPos]` is a vector2: [x,y] (m,m)  
-`[endPos] is a vector2: [x,y] (m,m)`*  
+`[endPos]` is a vector2: [x,y] (m,m)  
+`[type]` is the type of wall: wireframe or plain*  
 ```
-[room]:separator=[startPos]@[endPos]
+[room]:separator=[startPos]@[endPos]@[type]
 ```
 It will add the given coordinates to `[room].attributes["separators"]` witch is a list of all its separators parameters
 
