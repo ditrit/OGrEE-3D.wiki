@@ -8,7 +8,7 @@
 - [Colors definition](#Colors-definition)
 
 # Room template
-```
+```json
 {
   "slug"          : "",
   "orientation"   : "",
@@ -23,6 +23,9 @@
       { ... }
   ],
   "tiles"         : [
+      { ... }
+  ],
+  "vertices"         : [
       { ... }
   ],
   "rows"          : [
@@ -44,6 +47,12 @@ struct[] | colors        | Custom colors used only in the current json template.
 struct[] | tiles         | Tiles definition. ([See below](#Tiles-definition))
 struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition))
 float    | tileAngle     | rotation angle of all tiles
+int[2][] | vertices | Coordinates of the corners of the building
+
+
+<!--EndFragment-->
+</body>
+</html>
 ## Separators definition
 ```json
 {
