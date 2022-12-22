@@ -35,7 +35,6 @@
         - [Rack](#rack)
         - [Device](#Device)
         - [Group](#Group)
-    - [Move a rack](#Move-a-rack)
 - [Manipulate UI](#Manipulate-UI)
     - [Delay commands](#Delay-commands)
     - [Display infos panel](#Display-infos-panel)
@@ -45,11 +44,6 @@
     - [Move camera](#Move-camera)
     - [Translate camera](#Translate-camera)
     - [Wait between two translations](#Wait-between-two-translations)
-- [Communicate with API](#Communicate-with-API)
-    - [Get](#Get)
-    - [Post](#Post)
-    - [Put](#Put)
-    - [Delete](#Delete)
 - [Examples](#Examples)
 
 
@@ -110,12 +104,9 @@ Select one or several children of current selected object.
 
 ## Delete object
 Works with single or multi selection.  
-If `@server` is used, also delete item in server
 ```
 -[name]  
--selection  
--[name]@server  
--selection@server  
+-selection
 ```  
 
 ## Focus an object
@@ -208,6 +199,7 @@ Group must be child of a room or a rack
 A group is a box containing all given children.  
 - If the group is a child of a room, it can contain racks and corridors. 
 - If the group is a child of a rack, it can contain devices.
+
 `c1,c2,...,cN` are the short names (eg. A01 instead of tn.si.bd.ro.A01)  
 ```
 +group:[name]@{c1,c2,...,cN}
@@ -225,8 +217,7 @@ A corridor is a cold or warm corridor.
 +co:[name]@{r1,r2}@[temperature]
 ```
 
-# Set commands  
-You have to modify an object in the same file than its creation.   
+# Set commands
 ## Set colors for zones of all rooms in a datacenter
 ```
 [datacenter]:usableColor=[color]
@@ -297,14 +288,14 @@ You can make the font bold, italic or change its color.
 [name]:labelFont=color@[color]  
 ```
 
+### Modify label's background color
+You can change the label's background color when it is hovering over the object.  
+```
+[name]:labelBackground=[color]
+```
+
 ## Interact with objects
 The same way you can modify object's attributes, you can interact with them through specific commands.  
-
-- Load children of an OgreeObject
-Then connected to API, you can get 1 or 2 levels of children of an object. Asking 0 levels will unload all children.
-```
-[name]:details=[0|1|2]
-```
 
 ### Room
 - Display or hide tiles name
@@ -360,15 +351,6 @@ Then connected to API, you can get 1 or 2 levels of children of an object. Askin
 [name]:content=[true|false]
 ```
 
-## Move a rack
-You can move a rack in its room.  
-*`[pos]` is a Vector2 [x,y] (tile,tile): the new position of the rack by default.  
-If `@relative`, `[pos]` is the offset to apply to the rack instead*  
-```
-~[name]@[pos]
-~[name]@[pos]@relative
-```
-
 # Manipulate UI
 ## Delay commands
 You can put delay before each command: up to 2 seconds.  
@@ -417,37 +399,6 @@ You can define a delay between two camera translations.
 ```
 camera.wait=[time]
 ```   
-
-# Communicate with API  
-The server url is given in config file / command line argument.  
-Works only with customers and datacenters.  
-
-## Get  
-Get an item from server. Create the corresponding object in scene.  
-```
-api.get=[type/id]
-```  
-## Post  
-Post the item on server.  
-Automatically called on creation.  
-```
-api.post=[name]
-```  
-
-## Put  
-Put the item on server.  
-Automatically called 2 seconds after the last item modification.  
-```
-api.put=[name]
-```  
-
-## Delete  
-Delete the item on server only.  
-Automatically called if '@server' used on delete command.  
-```
-api.delete=[name]
-```  
-
 
 # Examples
 ```
