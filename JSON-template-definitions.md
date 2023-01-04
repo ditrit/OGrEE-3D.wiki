@@ -1,6 +1,7 @@
 # Contents
 - [Room template](#Room-template)
   - [Separators definition](#Separators-definition)
+  - [Pillars definition](#Pillars-definition)
   - [Tiles definition](#Tiles-definition)
   - [Rows definition](#Rows-definition)
 - [Object template](#Object-template)
@@ -17,6 +18,9 @@
   "technicalArea" : [front,back,right,left],
   "reservedArea"  : [front,back,right,left],
   "separators"    : [
+      { ... }
+  ],
+  "pillars"       : [
       { ... }
   ],
   "colors"        : [
@@ -42,7 +46,8 @@ float[]  | sizeWDHm      | Size of the room in meter.
 string   | floorUnit     | Unit used for placing objects in the room. List of possible units [here](https://github.com/ditrit/OGREE-3D/wiki/How-it-works#Floor-units).
 int[]    | technicalArea | Tiles used for the technical area.
 int[]    | reservedArea  | Tiles used for the reserved area.
-struct[] | separators    | Wire mesh walls ([See below](#Separators-definition)).
+struct[] | separators    | Wire mesh or plain walls ([See below](#Separators-definition)).
+struct[] | pillars       | Pillars in the room ([See below](#Pillars-definition)).
 struct[] | colors        | Custom colors used only in the current json template. ([See below](#Colors-definition))
 struct[] | tiles         | Tiles definition. ([See below](#Tiles-definition))
 struct[] | rows          | Not implemented yet. ([See below](#Aisles-definition))
@@ -50,14 +55,11 @@ float    | tileAngle     | rotation angle of all tiles
 int[2][] | vertices | Coordinates of the corners of the building
 
 
-<!--EndFragment-->
-</body>
-</html>
 ## Separators definition
 ```json
 {
-  "startPosXYm" : "",
-  "endPosXYm"   : "",
+  "startPosXYm" : [0,0],
+  "endPosXYm"   : [0,0],
   "type"        : "wireframe|plain"
 }
 ```
@@ -66,6 +68,20 @@ Type    | Attribute   | Comment
 float[] | startPosXYm | Starting point of the wall, [x, y] in meters.
 float[] | endPosXYm   | Ending point of the wall, [x, y] in meters.
 string  | type        | "wireframe" or "plain": how is it displayed in the 3D Client
+
+## Pillars definition
+```json
+{
+  "centerXY" : [0,0],
+  "sizeXY"   : [0,0],
+  "rotation" : 0
+}
+```
+Type    | Attribute   | Comment
+--------|-------------|----------
+float[] | centerXY    | Position of the center of the pillar, [x, y] in meters.
+float[] | sizeXY      | Width of the pillar, [x, y] in meters.
+string  | rotation    | Angle of the pillar in the room.
 
 ## Tiles definition
 ```json
