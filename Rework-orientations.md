@@ -74,6 +74,7 @@ The room template needs to be adapted as well: *orientation* becomes *axisOrient
   "technicalArea"   : [],
   "reservedArea"    : [],
   "separators"      : [],
+  "pillars"         : [],
   "colors"          : [],
   "tiles"           : [],
   "vertices"        : [],
