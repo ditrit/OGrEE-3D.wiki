@@ -18,7 +18,9 @@ So we don't need to give an orientation at this point.
 A building needs to have a rotation to turn it in the 3D space and fit the reality.
 ```
 +building:[name]@[pos]@[size]@[rotation]  
++building:[name]@[pos]@[rotation]@[template]  
 +bd:[name]@[pos]@[size]@[rotation]
++bd:[name]@[pos]@[rotation]@[template]
 ```
 With *rotation* being a float in degrees (can be negative).
 
@@ -49,7 +51,19 @@ With *axisOrientation* being one of those:
 New non standard attribute : *rotation*, required for a room.  
 New non standard attribute : *axisOrientation*, required for a room.  
 
-# Room templates
+# Templates
+
+## Building templates
+Buiding no longer needs orientation.
+```json
+{
+  "slug"          : "",
+  "sizeWDHm"      : [ 0, 0, 0 ],
+  "vertices"      : []
+}
+``` 
+
+## Room templates
 The room template needs to be adapted as well: *orientation* becomes *axisOrientation* with same possible values as stated before.
 ```json
 {
