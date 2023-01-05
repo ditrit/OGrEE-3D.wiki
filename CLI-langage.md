@@ -26,6 +26,7 @@
     - [Set colors for zones of all rooms in a datacenter](#Set-colors-for-zones-of-all-rooms-in-a-datacenter)
     - [Set reserved and technical zones of a room](#Set-reserved-and-technical-zones-of-a-room)
     - [Add a separator to a room](#Add-a-separator-to-a-room)
+    - [Add a pillar to a room](#Add-a-pillar-to-a-room)
     - [Modify object’s attribute](#Modify-objects-attribute)
     - [Labels](#Labels)
         - [Choose Label](#Choose-Label)
@@ -238,7 +239,7 @@ You can modify areas only if the room has no racks in it.
 ```
 
 ## Add a separator to a room
-Add a separator (wired wall) inside a room.  
+Add a separator (wired or plain wall) inside a room.  
 *`[startPos]` is a vector2: [x,y] (m,m)  
 `[endPos]` is a vector2: [x,y] (m,m)  
 `[type]` is the type of wall: wireframe or plain*  
@@ -246,6 +247,16 @@ Add a separator (wired wall) inside a room.
 [room]:separator=[startPos]@[endPos]@[type]
 ```
 It will add the given coordinates to `[room].attributes["separators"]` witch is a list of all its separators parameters
+
+## Add a pillar to a room
+Add a pillar inside a room.  
+*`[centerXY]` is a vector2: [x,y] (m,m)  
+`[sizeXY]` is a vector2: [x,y] (m,m)  
+`[rotation]` is the angle of the pillar, in degree*  
+```
+[room]:pillar=[centerXY]@[sizeXY]@[rotation]
+```
+It will add the given coordinates to `[room].attributes["pillars"]` witch is a list of all its pillars parameters
 
 ## Modify object's attribute
 Works with single or multi selection.  
