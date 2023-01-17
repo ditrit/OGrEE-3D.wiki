@@ -31,8 +31,9 @@ Name           | Comment                                       | tenant | site |
 ---------------|-----------------------------------------------|--------|------|----------|------|------|--------|-------|---------
 color          | Hexadecimal code                              | yes    |      |          |      |      |        |       |
 orientation    | See below                                     |        | yes  |          | yes  | yes  | yes    |       |
-posXY          | Serialized Vector2                            |        |      | yes      | yes  | yes  |        |       |
+posXY          | Serialized Vector2                            |        |      | yes      | yes  |      |        |       |
 posXYUnit      | See below                                     |        |      | yes      | yes  | yes  |        |       |
+posXYZ         | Serialized Vector3                            |        |      |          |      | yes  |        |       |
 size           | Serialized Vector2                            |        |      | yes      | yes  | yes  | yes    |       |
 sizeUnit       | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
 height         |                                               |        |      | yes      | yes  | yes  | yes    |       |
