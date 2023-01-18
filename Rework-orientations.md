@@ -58,6 +58,7 @@ Buiding no longer needs orientation.
 ```json
 {
   "slug"          : "",
+  "category"      : "building",
   "sizeWDHm"      : [ 0, 0, 0 ],
   "vertices"      : []
 }
@@ -68,6 +69,7 @@ The room template needs to be adapted as well: *orientation* becomes *axisOrient
 ```json
 {
   "slug"            : "",
+  "category"        : "room",
   "axisOrientation" : "",
   "sizeWDHm"        : [],
   "floorUnit"       : "",
