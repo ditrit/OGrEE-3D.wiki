@@ -17,9 +17,9 @@ So we don't need to give an orientation at this point.
 ## CLI command
 A building needs to have a rotation to turn it in the 3D space and fit the reality.
 ```
-+building:[name]@[pos]@[size]@[rotation]  
++building:[name]@[pos]@[rotation]@[size]  
 +building:[name]@[pos]@[rotation]@[template]  
-+bd:[name]@[pos]@[size]@[rotation]
++bd:[name]@[pos]@[rotation]@[size]
 +bd:[name]@[pos]@[rotation]@[template]
 ```
 With *rotation* being a float in degrees (can be negative).
@@ -34,9 +34,9 @@ To simplify the "old orientation" who defined 2 things, we split it into 2 argum
 - rotation to place the room in the 3D space  
 - axisOrientation to define the x & y axis (origin of the room)
 ```
-+room:[name]@[pos]@[size]@[rotation]@[axisOrientation]@[floorUnit]  
++room:[name]@[pos]@[rotation]@[size]@[axisOrientation]@[floorUnit]  
 +room:[name]@[pos]@[rotation]@[template]
-+ro:[name]@[pos]@[size]@[rotation]@[axisOrientation]@[floorUnit]  
++ro:[name]@[pos]@[rotation]@[size]@[axisOrientation]@[floorUnit]  
 +ro:[name]@[pos]@[rotation]@[template]
 ```
 With *rotation* being a float in degrees (can be negative).  
