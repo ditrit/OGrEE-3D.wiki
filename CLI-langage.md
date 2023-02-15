@@ -1,3 +1,5 @@
+**OUTDATED, please see https://github.com/ditrit/OGrEE-CLI/wiki/CLI-language**
+
 # Contents
 - [Glossary](#Glossary)
 - [Variables](#Variables)
