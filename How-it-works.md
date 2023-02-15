@@ -38,7 +38,7 @@ size           | Serialized Vector2                            |        |      |
 sizeUnit       | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
 height         |                                               |        |      | yes      | yes  | yes  | yes    |       |
 heightUnit     | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
-template       |                                               |        |      |          | yes  | yes  | yes    |       |
+template       |                                               |        |      | yes      | yes  | yes  | yes    |       |
 floorUnit      | See below                                     |        |      |          | yes  |      |        |       |
 sizeU          | Optional if template if defined               |        |      |          |      |      | yes    |       |
 slot           | Optional if posU if defined                   |        |      |          |      |      | yes    |       |
