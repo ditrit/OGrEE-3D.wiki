@@ -121,7 +121,7 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 }
 ```
 Possible UI instructions:
-- Delay
+## Delay
 ```
 {
   "command" : "delay",
@@ -129,7 +129,7 @@ Possible UI instructions:
 }
 ```
 
-- Infos panel
+## Infos panel
 ```
 {
   "command" : "infos",
@@ -137,7 +137,7 @@ Possible UI instructions:
 }
 ```
 
-- Debug panel
+## Debug panel
 ```
 {
   "command" : "debug",
@@ -145,7 +145,7 @@ Possible UI instructions:
 }
 ```
 
-- Highlight an object
+## Highlight an object
 ```
 {
   "command" : "highlight",
@@ -153,7 +153,7 @@ Possible UI instructions:
 }
 ```
 
-- Clear cache
+## Clear cache
 ```
 {
   "command" : "clearcache",
@@ -180,7 +180,7 @@ A camera instruction is:
 
 Possible camera instructions:
 
-- Move
+## Move
 ```
 {
   "command"  : "move",
@@ -189,7 +189,7 @@ Possible camera instructions:
 }
 ```
 
-- Translate
+## Translate
 ```
 {
   "command"  : "translate",
@@ -198,7 +198,7 @@ Possible camera instructions:
 }
 ```
 
-- Wait 
+## Wait 
 ```
 {
   "command"  : "wait",
