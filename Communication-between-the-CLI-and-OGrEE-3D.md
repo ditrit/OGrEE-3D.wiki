@@ -153,6 +153,14 @@ Possible UI instructions:
 }
 ```
 
+- Clear cache
+```
+{
+  "command" : "clearcache",
+  "data" : ""
+}
+```
+
 # Manipulate camera
 Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-camera)
 ```
