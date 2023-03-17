@@ -42,7 +42,7 @@ To simplify the "old orientation" who defined 2 things, we split it into 2 argum
 With *rotation* being a float in degrees (can be negative).  
 With *axisOrientation* being one of those:  
 - +x+y
-- +x-y
+- +x-y 
 - -x-y
 - -x+y
 
@@ -50,6 +50,25 @@ With *axisOrientation* being one of those:
 *orientation* is no longer required as a non standard attribute.  
 New non standard attribute : *rotation*, required for a room.  
 New non standard attribute : *axisOrientation*, required for a room.  
+
+# Racks
+
+## CLI command
+We need to be more precise on when placing a rack.
+```
++rack:[name]@[pos]@[unit]@[rotation]@[size]
++rack:[name]@[pos]@[unit]@[rotation]@[template] 
++rk:[name]@[pos]@[unit]@[rotation]@[size]
++rk:[name]@[pos]@[unit]@[rotation]@[template] 
+```
+With *unit* being an optionnal parameter to override floorUnit from parent room.  
+With *rotation* being either :
+- the rotation in degrees (0 - 360)
+- an harcoded value : "front", "rear", "right", "left".  
+
+## Attributes
+*orientation* is no longer required as a non standard attribute.
+New non standard attribute : *rotation*, required for a rack
 
 # Templates
 
