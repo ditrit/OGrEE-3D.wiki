@@ -63,8 +63,14 @@ We need to be more precise on when placing a rack.
 ```
 With *unit* being an optionnal parameter to override floorUnit from parent room.  
 With *rotation* being either :
-- the rotation in degrees (0 - 360)
-- an harcoded value : "front", "rear", "right", "left".  
+- the vector 3 defining the rotation [x, y, z] in degree
+- an harcoded value : 
+  - front = [0,180,0]
+  - rear = [0,0,0]
+  - left = [0,0,90]
+  - right = [0,0,-90]
+  - top = [90,0,0]
+  - bottom = [-90,0,0]
 
 ## Attributes
 *orientation* is no longer required as a non standard attribute.
