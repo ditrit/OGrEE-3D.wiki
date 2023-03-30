@@ -1,4 +1,4 @@
-**OUTDATED, please see https://github.com/ditrit/OGrEE-CLI/wiki/JSON-templates-definitions**
+**OUTDATED, please see https://github.com/ditrit/OGrEE-Core/wiki/JSON-templates-definitions**
 
 # Contents
 - [Room template](#Room-template)
