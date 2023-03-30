@@ -4,6 +4,7 @@
   - [Non standard attributes](#Non-standard-attributes)
 - [Recognized values](#Recognized-values)
   - [Categories](#Categories)
+  - [AxisOrientation](#AxisOrientation)
   - [Orientations](#Orientations)
   - [Floor units](#Floor-units)
   - [Units](#Units)
@@ -27,24 +28,26 @@ Dictrionary\<string, string\> | attributes    | Non standard attributes
 ## Non standard attributes
 - Some attributes are mandatory to create specific objects, but are non standard.  
 
-Name           | Comment                                       | tenant | site | building | room | rack | device | group | corridor
----------------|-----------------------------------------------|--------|------|----------|------|------|--------|-------|---------
-color          | Hexadecimal code                              | yes    |      |          |      |      |        |       |
-orientation    | See below                                     |        | yes  |          | yes  | yes  | yes    |       |
-posXY          | Serialized Vector2                            |        |      | yes      | yes  |      |        |       |
-posXYUnit      | See below                                     |        |      | yes      | yes  | yes  |        |       |
-posXYZ         | Serialized Vector3                            |        |      |          |      | yes  |        |       |
-size           | Serialized Vector2                            |        |      | yes      | yes  | yes  | yes    |       |
-sizeUnit       | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
-height         |                                               |        |      | yes      | yes  | yes  | yes    |       |
-heightUnit     | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
-template       |                                               |        |      | yes      | yes  | yes  | yes    |       |
-floorUnit      | See below                                     |        |      |          | yes  |      |        |       |
-sizeU          | Optional if template if defined               |        |      |          |      |      | yes    |       |
-slot           | Optional if posU if defined                   |        |      |          |      |      | yes    |       |
-posU           | Optional if slot if defined                   |        |      |          |      |      | yes    |       |
-content        | All list for group, only corners for corridor |        |      |          |      |      |        | yes   | yes
-temperature    | cold or warm                                  |        |      |          |      |      |        |       | yes
+Name            | Comment                                       | tenant | site | building | room | rack | device | group | corridor
+----------------|-----------------------------------------------|--------|------|----------|------|------|--------|-------|---------
+color           | Hexadecimal code                              | yes    |      |          |      |      |        |       |
+orientation     | See below                                     |        |      |          |      | yes  | yes    |       |
+posXY           | Serialized Vector2                            |        |      | yes      | yes  |      |        |       |
+posXYUnit       | See below                                     |        |      | yes      | yes  | yes  |        |       |
+posXYZ          | Serialized Vector3                            |        |      |          |      | yes  |        |       |
+rotation        | float                                         |        |      | yes      | yes  |      |        |       |
+axisOrientation | See below                                     |        |                 | yes  |      |        |       |
+size            | Serialized Vector2                            |        |      | yes      | yes  | yes  | yes    |       |
+sizeUnit        | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
+height          |                                               |        |      | yes      | yes  | yes  | yes    |       |
+heightUnit      | See below                                     |        |      | yes      | yes  | yes  | yes    |       |
+template        |                                               |        |      | yes      | yes  | yes  | yes    |       |
+floorUnit       | See below                                     |        |      |          | yes  |      |        |       |
+sizeU           | Optional if template if defined               |        |      |          |      |      | yes    |       |
+slot            | Optional if posU if defined                   |        |      |          |      |      | yes    |       |
+posU            | Optional if slot if defined                   |        |      |          |      |      | yes    |       |
+content         | All list for group, only corners for corridor |        |      |          |      |      |        | yes   | yes
+temperature     | cold or warm                                  |        |      |          |      |      |        |       | yes
 
 - Some other attributes aren't mandatory but have an inpact in the objects.
 
@@ -61,7 +64,7 @@ tiles          | Serialized list of tiles\*         |        |      |          |
 rows           | Serialized list of rows\*          |        |      |          | yes  |      |        |       |
 customColors   | Serialized list of custom colors\* |        |      |          | yes  |      |        |       |
 
-\* More details [here](https://github.com/ditrit/OGrEE-3D/wiki/JSON-template-definitions#room-template)
+\* More details [here](https://github.com/ditrit/OGrEE-Core/wiki/JSON-templates-definitions#room-template)
 
 - You can also add any custom attribute in `object.attributes`.
 
@@ -76,20 +79,14 @@ customColors   | Serialized list of custom colors\* |        |      |          |
 - group
 - corridor
 
-## Orientations
+## AxisOrientation
+- +x+y
+- +x-y
+- -x-y
+- -x+y 
+
+## Orientation
 Depending of the object category, the orientation can have specific values.  
-
-**For a site:**
-- EN
-- NW
-- WS
-- SE
-
-**For a room:**
-- [+|-]E[+|-]N
-- [+|-]N[+|-]W
-- [+|-]W[+|-]S
-- [+|-]S[+|-]E  
 
 **For a rack:**
 - front
