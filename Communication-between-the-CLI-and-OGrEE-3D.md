@@ -30,19 +30,19 @@ These values will override/replace the ones given in config.json.
 
 # Load a template
 
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#load-template-from-json).
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#load-template-from-json).
 ```
 {
   "type" : "load template",
   "data" : <JSON of the template>
 }
 ```
-JSON Template structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/JSON-template-definitions).
+JSON Template structure is described [here](https://github.com/ditrit/OGrEE-Core/wiki/JSON-templates-definitions).
 
 # Hierarchy commands
 
 ## Select an object
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#select-an-object)
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#select-an-object)
 ```
 {
   "type" : "select",
@@ -51,7 +51,7 @@ Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-lan
 ```
 
 ## Delete an object
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#delete-object)
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#delete-object)
 ```
 {
   "type" : "delete",
@@ -60,7 +60,7 @@ Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-lan
 ```
 
 ## Focus an object
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#focus-an-object)
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#focus-an-object)
 ```
 {
   "type" : "focus",
@@ -71,7 +71,7 @@ Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-lan
 # Objects manipulation
 
 ## Create commands
-Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#create-commands)
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#create-commands)
 ```
 {
   "type" : "create",
@@ -81,7 +81,7 @@ Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-la
 JSON object structure is described [here](https://github.com/ditrit/OGrEE-3D/wiki/How-it-works#ogreeobject-class).
 
 ## Set commands
-Corresponding CLI command [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#Set-commands)
+Corresponding CLI command [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#Set-commands)
 
 ### Modify an object
 ```
@@ -94,8 +94,8 @@ JSON object structure is described [here](https://github.com/ditrit/OGrEE-3D/wik
 
 ### Interact with an object
 Some keywords are used only for interacting with OGrEE 3D
-- [Labels commands](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#labels)
-- [Interaction with objects](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#interact-with-objects)
+- [Labels commands](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#labels)
+- [Interaction with objects](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#interact-with-objects)
 ```
 {
   "type" : "interact",
@@ -113,7 +113,7 @@ Some keywords are used only for interacting with OGrEE 3D
 
 
 # Manipulate UI
-Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-ui)
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#manipulate-ui)
 ```
 {
   "type" : "ui",
@@ -162,7 +162,7 @@ Possible UI instructions:
 ```
 
 # Manipulate camera
-Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-3D/wiki/CLI-langage#manipulate-camera)
+Corresponding CLI commands [here](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language#manipulate-camera)
 ```
 {
   "type" : "camera",
