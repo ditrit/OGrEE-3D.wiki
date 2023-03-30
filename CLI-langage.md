@@ -1,4 +1,4 @@
-**OUTDATED, please see https://github.com/ditrit/OGrEE-CLI/wiki/CLI-language**
+**OUTDATED, please see https://github.com/ditrit/OGrEE-Core/wiki/CLI-language**
 
 # Contents
 - [Glossary](#Glossary)
