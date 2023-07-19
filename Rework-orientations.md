@@ -76,6 +76,23 @@ With *rotation* being either :
 *orientation* is no longer required as a non standard attribute.
 New non standard attribute : *rotation*, required for a rack
 
+# Corridors
+
+## CLI command
+We need to be more precise on when placing a rack.
+```
++corridor:[name]@[pos]@[unit]@[rotation]@[size]@[temperature]
++co:[name]@[pos]@[unit]@[rotation]@[size]@[temperature]
+
+```
+Same placement as racks
+
+## Attributes
+No longer need *content*
+A lot of new attributes: *posXYZ*, *posXYUnit*, *rotation*, *size*, *sizeUnit*, *height*, *heightUnit* with same possible values as in a rack
+
+
+
 # Templates
 
 ## Building templates
