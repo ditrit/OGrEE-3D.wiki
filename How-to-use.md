@@ -12,7 +12,7 @@
 # Starting configuration
 
 ## Config file
-By default, the *config.toml* file should be in the same folder as the executable.   
+By default, the *config.toml* file should be in the parent folder of the executable.   
 Name             | Type    | Comment
 -----------------|---------|-----------
 verbose          | boolean | Not implemented yet
