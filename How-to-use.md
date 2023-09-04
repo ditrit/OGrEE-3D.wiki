@@ -13,17 +13,21 @@
 
 ## Config file
 By default, the *config.toml* file should be in the same folder as the executable.   
-Name            | Type    | Comment
-----------------|---------|-----------
-verbose         | boolean | Not implemented yet
-fullscreen      | bool    |
-cachePath       | string  | Path of the cache directory. It will store log.txt and fbx files
-cacheLimitMo    | int     | Limit size of the cache directory
-cliPort         | int     | The port use for TCP connection to the CLI  
-alphaOnInteract | int     | From 0 to 100: the alpha applied to an object when it's selected/focused/edited
-textures        | table   | name = path (string). [path] can be a local file or an url 
-colors          | table   | name = value (string). [value] can be #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
-temperature     | table   | Table of mixed values. Details [here](https://github.com/ditrit/OGrEE-3D/wiki/How-to-use#temperature-table-details)
+Name             | Type    | Comment
+-----------------|---------|-----------
+verbose          | boolean | Not implemented yet
+fullscreen       | bool    |
+cachePath        | string  | Path of the cache directory. It will store log.txt and fbx files
+cacheLimitMo     | int     | Limit size of the cache directory
+cliPort          | int     | The port use for TCP connection to the CLI  
+alphaOnInteract  | int     | From 0 to 100: the alpha applied to an object when it's selected/focused/edited
+doubleClickDelay | float   | Time between 2 clics for double click detection
+moveSpeed        | float   | Speed of camera movement (from keyboard or mouse inputs)
+rotationSpeed    | float   | Speed of camera rotation(from keyboard or mouse inputs)
+humanHeight      | float   | Height of the camera in *Human mode movement*
+textures         | table   | name = path (string). [path] can be a local file or an url 
+colors           | table   | name = value (string). [value] can be #RRGGBB or literal colors are listed [here](https://docs.unity3d.com/ScriptReference/ColorUtility.TryParseHtmlString.html)
+temperature      | table   | Table of mixed values. Details [here](https://github.com/ditrit/OGrEE-3D/wiki/How-to-use#temperature-table-details)
 
 ### Specific *colors* values
 Some *colors* values have a direct impact for the 3D client UI
