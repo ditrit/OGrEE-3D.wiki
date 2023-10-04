@@ -1,6 +1,6 @@
 # General rule
 For every object, we have to place it in it's parent space using position and rotation.
-Position and rotation are applied to the object's pivot which is placed at the **bottom lower left corner** of the object.
+Position (vector2) and rotation (float) are applied to the object's pivot which is placed at the **bottom lower left corner** of the object.
 
 # Buildings and rooms
 
@@ -19,3 +19,6 @@ You can locate it by enabling *localCS* of the room in OGrEE-3D.
 
 ## Racks and corridors
 
+Racks and corridors are placed using a position (vector3) and a rotation (vector3), using the parent room coordinates system.
+
+If you rotate the object around X or Y axis, you will have to update the position to compensate.
