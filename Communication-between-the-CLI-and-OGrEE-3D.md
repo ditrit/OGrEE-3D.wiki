@@ -207,3 +207,25 @@ Possible camera instructions:
 }
 ```
 This one is a "hack" to keep the same data structure as the other camera commands: rotation.x = 999 is used as a keycode for rotation.y = time to wait.
+
+
+# Tags
+## Modify
+```json
+{
+  "type" : "modify-tag",
+  "data" : 
+    {
+        "old-slug" : ""
+        "tag" : <JSON of the updated tag>
+    }
+}
+```
+
+## Delete
+```json
+{
+    "type" : "delete-tag",
+    "data" : "tag-slug"
+}
+```
