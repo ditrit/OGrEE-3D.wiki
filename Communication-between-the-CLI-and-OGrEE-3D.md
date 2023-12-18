@@ -229,3 +229,30 @@ This one is a "hack" to keep the same data structure as the other camera command
     "data" : "tag-slug"
 }
 ```
+
+# Layers
+## Create
+```json
+  "type" : "create-layer",
+  "data" : <JSON of the created layer>
+```
+
+## Modify
+```json
+{
+  "type" : "modify-layer",
+  "data" : 
+    {
+        "old-slug" : ""
+        "layer" : <JSON of the updated layer>
+    }
+}
+```
+
+## Delete
+```json
+{
+    "type" : "delete-layer",
+    "data" : "layer-slug"
+}
+```
