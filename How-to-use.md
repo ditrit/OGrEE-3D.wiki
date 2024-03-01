@@ -143,8 +143,7 @@ Details about the CLI langage: https://github.com/ditrit/OGREE-Core/wiki/CLI-lan
 This is the standard hierarchy for OGrEE objects.
 You can display objects starting every levels. If you want to display something which cannot be inserted in the loaded hierarchy, the client will ask you to erase the previous hierarchy.
 ```
-Tenant
- |_ Site
+   Site
      |_ Building
          |_ Room
              |_Rack
