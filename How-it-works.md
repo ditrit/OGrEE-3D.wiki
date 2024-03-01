@@ -28,7 +28,7 @@ Dictrionary\<string, string\> | attributes    | Non standard attributes
 ## Non standard attributes
 - Some attributes are mandatory to create specific objects, but are non standard.  
 
-Name            | Comment                                       | tenant | site | building | room | rack | device | group | corridor
+Name            | Comment                                       | domain | site | building | room | rack | device | group | corridor
 ----------------|-----------------------------------------------|--------|------|----------|------|------|--------|-------|---------
 color           | Hexadecimal code                              | yes    |      |          |      |      |        |       |
 orientation     | See below                                     |        |      |          |      | yes  | yes    |       |
@@ -49,9 +49,9 @@ posU            | Optional if slot if defined                   |        |      
 content         | All list for group, only corners for corridor |        |      |          |      |      |        | yes   | yes
 temperature     | cold or warm                                  |        |      |          |      |      |        |       | yes
 
-- Some other attributes aren't mandatory but have an inpact in the objects.
+- Some other attributes aren't mandatory but have an impact in the objects.
 
-Name           | Comment                            | tenant | site | building | room | rack | device | group | corridor
+Name           | Comment                            | domain | site | building | room | rack | device | group | corridor
 ---------------|------------------------------------|--------|------|----------|------|------|--------|-------|---------
 color          | Hexadecimal code                   |        |      |          |      | yes  | yes    | yes   |
 usableColor    | Hexadecimal code                   |        | yes  |          |      |      |        |       |
@@ -70,7 +70,7 @@ customColors   | Serialized list of custom colors\* |        |      |          |
 
 # Recognized values
 ## Categories
-- tenant
+- domain
 - site
 - building
 - room
@@ -86,7 +86,7 @@ customColors   | Serialized list of custom colors\* |        |      |          |
 - -x+y 
 
 ## Orientation
-Depending of the object category, the orientation can have specific values.  
+A Vector3 but, depending of the object category, the orientation can have specific values.  
 
 **For a rack:**
 - front
@@ -111,4 +111,4 @@ Depending of the object category, the orientation can have specific values.
 - m
 - U
 - OU
-- tile
+- t
