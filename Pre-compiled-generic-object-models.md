@@ -21640,7 +21640,6 @@ endsolid Exported from Blender-3.4.1
 ```
 
 ## cabinet
-
 ```stl
 solid Exported from Blender-3.4.1
 facet normal 0.000000 0.000000 -1.000000
@@ -25270,11 +25269,9 @@ vertex -0.447303 0.270636 1.032412
 endloop
 endfacet
 endsolid Exported from Blender-3.4.1
-
 ```
 
 ## cabinet-two-doors
-
 ```stl
 solid Exported from Blender-3.4.1
 facet normal -0.000848 1.000000 0.000000
@@ -77712,7 +77709,7 @@ endsolid Exported from Blender-3.4.1
 
 ## desktable
 
-![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/b1f63d03-cb81-4b9c-bef2-f7ce931be9bb)
+![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/04e4d8c5-c6fa-4471-a818-77eeab94dc9f)
 
 ## metal-chair
 
@@ -86693,12 +86690,11 @@ vertex 0.098609 0.170690 0.580898
 endloop
 endfacet
 endsolid Exported from Blender-3.4.1
-
 ```
 
 ## shelf
 
-![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/891e7f04-e397-4070-9b19-7edda5649b1f)
+![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/6b8c7950-1040-44f3-b109-8c43c2e68639)
 
 ## small-table
 
@@ -121712,7 +121708,6 @@ vertex 0.972723 0.278057 0.767796
 endloop
 endfacet
 endsolid Exported from Blender-3.4.1
-
 ```
 
 ## tall-cabinet
@@ -124492,9 +124487,8 @@ vertex -0.740403 -0.277446 0.107554
 endloop
 endfacet
 endsolid Exported from Blender-3.4.1
-
 ```
 
 ## working-table
 
-![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/8daed98e-9cca-4edf-8b54-fb380789fc61)
+![image](https://github.com/ditrit/OGrEE-3D/assets/38135086/5ae1baee-708e-4f82-9618-e27adb889604)
