@@ -37,6 +37,6 @@ Some use cases:
 
 # Work with OGrEE 3D
 To work in OGrEE 3D, we use a CLI langage: either in the build-in CLI or by loading a .ocli file: [CLI langage
-](https://github.com/ditrit/OGrEE-Core/wiki/CLI-language).  
+](https://github.com/ditrit/OGrEE-Core/wiki/%F0%9F%93%97-%5BUser-Guide%5D-CLI-%E2%80%90-Language).  
 Some objects, like a room, a rack or a device can be defined by a template: [JSON templates definitions
-](https://github.com/ditrit/OGrEE-Core/wiki/JSON-templates-definitions).  
+](https://github.com/ditrit/OGrEE-Core/wiki/%F0%9F%93%97-%5BUser-Guide%5D-API-%E2%80%90-JSON-templates-definitions).  
