@@ -20,6 +20,7 @@ fullscreen       | bool    |
 cachePath        | string  | Path of the cache directory. It will store log.txt and fbx files
 cacheLimitMo     | int     | Limit size of the cache directory
 cliPort          | int     | The port use for TCP connection to the CLI  
+fbxRoot          | string  | Root of the path to get fbx models. Can be url or uri
 alphaOnInteract  | int     | From 0 to 100: the alpha applied to an object when it's selected/focused/edited
 doubleClickDelay | float   | Time between 2 clics for double click detection
 moveSpeed        | float   | Speed of camera movement (from keyboard or mouse inputs)
@@ -68,6 +69,8 @@ fbxRoot = "https://github.com/ditrit/OGrEE-3dModels/raw/master/"
 alphaOnInteract = 50
 # Value clamped from 0.01 to 1, 0.25 by default
 doubleClickDelay = 0.25
+# Enable or disable automatic U Helpers generation
+autoUHelpers = true
 
 # Camera settings
 # Value clamped from 1 to 50, 15 by default
@@ -112,7 +115,6 @@ customTemperatureGradient = [
     [255,255,0,70],
     [255,0,0,100]
 ]
-
 ```
 
 ## Command line arguments
